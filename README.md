@@ -1,0 +1,148 @@
+<details>
+<summary>🇧🇷 <strong>Ler este Case Study em Português (PT-BR)</strong> — clique para expandir</summary>
+
+<br />
+
+## ✦ Aura `v1.0.0` — Ilha Dinâmica & Agente Pessoal "Jarvis" para Windows (Case Study & Arquitetura)
+
+Este repositório é o **showcase público de arquitetura, segurança e produto** da **Aura (`v1.0.0`)** — uma **Ilha Dinâmica nativa para Windows 10/11 e Agente Pessoal Inteligente estilo Jarvis**, construída em **Electron 34 (Chromium GPU 32-bit), React 19, TypeScript, Tailwind CSS v4, Framer Motion, Sidecar Nativo Persistente em C# (.NET / WinRT / CoreAudio / Win32), Gemini 4 Hydrogen (`@google/genai`) + Ollama Local, Windows DPAPI, Vitest e NSIS**.
+
+🌐 **Simulador Interativo ao Vivo & Vitrine (GitHub Pages):** https://murillodejesus.github.io/aura-showcase/?lang=pt
+
+> 🔒 **Por que este repositório não contém o código-fonte completo?**  
+> A Aura (`aura-local`) é um software desktop pessoal instalado e em evolução contínua no Windows; o repositório principal permanece privado. Este showcase apresenta um **simulador interativo funcional da Ilha Aura direto no navegador**, além da arquitetura detalhada, decisões de engenharia nativa no Windows, blindagem de privacidade/segurança e integração híbrida de IA.
+
+### Destaques de Engenharia da `v1.0.0`
+- **✦ Geometria Zero-Flicker em `y = 0` & 3 Núcleos Vivos (`Aura Core`):** janela translúcida de 32 bits colada no topo do monitor com orelhas côncavas (`NotchEars`), *click-through* cirúrgico por frame (`setIgnoreMouseEvents(true, { forward: true })`), suspensão automática para **`0%` de uso de GPU/CPU** em jogos/vídeos tela cheia (`visibilitychange`) e troca instantânea entre **Orbe Prisma** (plasma Canvas 60 FPS), **Visor Jarvis** (anéis HUD) e **Linha Neural**.
+- **🎵 Spotify & Mídia Nativa WinRT GSMTC + Letras Ao Vivo:** controla Spotify, YouTube e Apple Music diretamente pela sessão nativa do Windows (zero chave de API paga), extraindo a paleta dominante da capa para tingir o fundo da Ilha com letras sincronizadas (`lrclib`).
+- **🖥 Sidecar Persistente C# (`< 5 ms` JSON-RPC) & Telemetria RTX:** compilado via `csc.exe` nativo do Windows (sem exigir 6 GB de compiladores C++/Rust), lê CPU, RAM e **GPU NVIDIA RTX (`%`, `°C` e `VRAM` via `nvidia-smi`)**, foca ou encerra janelas ativas, organiza a pasta *Downloads* sem sobrescrever arquivos e controla brilho interno (`WMI`), monitores externos (`DDC/CI`) e áudio/microfone (`CoreAudio`).
+- **🧠 Cérebro IA Híbrido em 3 Camadas ("Jarvis"):**
+  1. **Gemini 4 Hydrogen (`@google/genai`):** *Function Calling* multi-etapas encadeado em 10+ skills do Windows com **0% de consumo da VRAM local**.
+  2. **Ollama Local (`127.0.0.1:11434` • `qwen2.5:3b`):** fallback automático offline.
+  3. **Roteador Reflexo `< 10 ms`:** executa comandos diretos de mídia, brilho, som, água e lembretes instantaneamente mesmo sem internet.
+- **🎙 Ditado Universal no Cursor (`Ctrl+Shift+Space`) & Visão com Guarda Bancária:** transcrição via `gemini-transcribe-1` injetada direto no cursor de qualquer app via Win32 `SendInput` Unicode (sem sujar a área de transferência) + leitura de tela sob demanda que **bloqueia automaticamente janelas de banco, login, 2FA, `.env` e cofres de senha**.
+- **📦 Instalador NSIS `.exe`, Cofre DPAPI & API Loopback p/ Agentes:** chaves criptografadas em disco via **Windows DPAPI** (`safeStorage`), servidor `127.0.0.1:47831` REST/SSE autenticado (`timingSafeEqual`) para **Antigravity, Claude Code, Cursor e Codex**, tour guiado de 4 etapas (*"Me mostra como"*), updater com verificação **SHA-256** e **18 testes automatizados no Vitest**.
+
+---
+
+</details>
+
+# ✦ Aura `v1.0.0` — Windows Dynamic Island & Personal Jarvis AI (Architecture & Live Showcase)
+
+![Version](https://img.shields.io/badge/version-v1.0.0-22d3ee?style=for-the-badge&labelColor=060b18)
+![Electron + React 19](https://img.shields.io/badge/Electron%2034-React%2019%20%2B%20TS-38bdf8?style=for-the-badge&logo=electron&logoColor=white)
+![Native Bridge](https://img.shields.io/badge/Native%20Sidecar-C%23%20WinRT%20%2B%20CoreAudio-a855f7?style=for-the-badge&logo=dotnet)
+![Hybrid AI](https://img.shields.io/badge/Jarvis%20AI-Gemini%204%20%2B%20Ollama-4285F4?style=for-the-badge&logo=google)
+![Windows Installer](https://img.shields.io/badge/Windows%2010%2F11-NSIS%20x64%20SHA--256-10b981?style=for-the-badge&logo=windows)
+
+Public product showcase, architecture case study, and **interactive browser simulator** for **Aura (`v1.0.0`)** — a native **Windows 10/11 Dynamic Island & Hybrid Personal Jarvis Agent** built with **Electron 34 (32-bit GPU compositing), React 19, TypeScript, Tailwind CSS v4, Framer Motion, a persistent C# (.NET / WinRT / CoreAudio / Win32) native sidecar, Google Gemini 4 (`@google/genai`) + local Ollama fallback, Windows DPAPI encryption, Vitest, and NSIS**.
+
+🌐 **Live Interactive Island Simulator & Showcase (GitHub Pages):** https://murillodejesus.github.io/aura-showcase/  
+💚 **Companion Engineering Case Study (MyPocket PWA):** https://github.com/murillodejesus/mypocket-showcase
+
+> 🔒 **Repository Note:** Aura (`aura-local`) is an active personal desktop application installed daily on Windows, so its production repository remains private. This showcase provides a **live interactive Aura Dynamic Island simulator in the browser**, along with system architecture diagrams, native Windows interop patterns, and local-first security engineering.
+
+---
+
+## 🖥️ Obsidian & Aurora Glass Modules (100% Demo Mode)
+
+<p align="center">
+  <table>
+    <tr>
+      <td align="center"><strong>✦ Top-Docked Notch &amp; 3 Aura Cores</strong></td>
+      <td align="center"><strong>🎵 WinRT Spotify &amp; Synced Lyrics</strong></td>
+      <td align="center"><strong>🖥 RTX Telemetry &amp; DDC/CI Sliders</strong></td>
+    </tr>
+    <tr>
+      <td><img src="site/screenshots/island-cores.svg" alt="Top-Docked Concave Notch and 3 Live Aura Cores" width="260" /></td>
+      <td><img src="site/screenshots/spotify-media.svg" alt="Adaptive Album Palette and Synced Lyrics" width="260" /></td>
+      <td><img src="site/screenshots/pc-telemetry.svg" alt="NVIDIA RTX Telemetry and WMI DDC/CI Sliders" width="260" /></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🧠 3-Tier Hybrid Jarvis Brain</strong></td>
+      <td align="center"><strong>⏱ Natural Reminders &amp; Dropzone</strong></td>
+      <td align="center"><strong>🔌 Central Studio &amp; Agent API</strong></td>
+    </tr>
+    <tr>
+      <td><img src="site/screenshots/jarvis-agent.svg" alt="3-Tier Hybrid Jarvis AI and Cursor Dictation" width="260" /></td>
+      <td><img src="site/screenshots/routine-shelf.svg" alt="Natural Reminders, Pomodoro and Persistent Shelf" width="260" /></td>
+      <td><img src="site/screenshots/central-api.svg" alt="Central Aura Studio and Loopback Agent API" width="260" /></td>
+    </tr>
+  </table>
+</p>
+
+*(Test the **live interactive Aura Dynamic Island** with 60 FPS Canvas orb, adaptive Spotify colors, brightness sliders, Pomodoro timer, and compositional Jarvis commands directly on [GitHub Pages](https://murillodejesus.github.io/aura-showcase/#island-stage).)*
+
+---
+
+## ✨ Engineering Highlights (`v0.1.0` → `v1.0.0`)
+
+- **✦ Zero-Flicker 32-Bit Island & Surgical Click-Through:** Instead of resizing an OS window on hover (which triggers Windows DWM border flicker) or settling for 1-bit color-key transparency, Aura keeps a frameless Chromium GPU stage docked at `y = 0` with concave `NotchEars` and toggles `setIgnoreMouseEvents(ignore, { forward: true })` per frame — automatically pausing its 60 FPS Canvas loop (`0%` idle GPU/CPU) whenever fullscreen games or videos run.
+- **⚡ Persistent `< 5 ms` C# / WinRT / CoreAudio Sidecar:** Compiled using Windows' built-in `.NET Framework 4.8` `csc.exe` (zero 6 GB Visual Studio C++ or Rust build dependency) and unpacked to `app.asar.unpacked`. Communicates via newline-delimited JSON-RPC over `stdio` for WinRT `GSMTC` media sessions, `nvidia-smi` RTX GPU metrics, internal `WMI` + external monitor `DDC/CI` brightness, `CoreAudio` volume/mic mute, and Win32 `SendInput` Unicode cursor dictation.
+- **🧠 3-Tier Hybrid Jarvis Orchestration:**
+  1. **Cloud Compositional Tier (`gemini-4-hydrogen` via `@google/genai`):** Multi-step function calling across 10+ desktop skills with **0% local GPU VRAM footprint**, paired with `gemini-transcribe-1` STT and `gemini-3.8-flash-lite-tts`.
+  2. **Local Offline Tier (`Ollama` • `qwen2.5:3b`):** Automatic local LLM fallback on `127.0.0.1:11434`.
+  3. **Deterministic Reflex Router (`< 10 ms`):** Instant regex/intent execution for media, brightness, volume, hydration, and reminders even completely offline.
+- **🛡️ Local-First DPAPI Vault & Screen Vision Privacy Guard:** Secrets are encrypted on disk with Windows **DPAPI** (`safeStorage`). Screen vision runs strictly on explicit user command and passes through `inspectScreenPrivacyGuard()`, blocking capture whenever foreground window titles match banking, PIX, password vaults (`1Password`, `Bitwarden`, `KeePass`), 2FA/login pages, or `.env` files.
+- **🔌 Loopback Coding-Agent Bridge & SHA-256 NSIS Installer:** Local REST + SSE server bound exclusively to `127.0.0.1:47831` (`crypto.timingSafeEqual` Bearer auth) lets **Antigravity, Claude Code, Cursor, and webhooks** trigger live Island notifications. Packaged as `Aura-Setup-1.0.0-x64.exe` with multi-DPI `.ico`, 4-step interactive onboarding tour, `--hidden` login autostart, SHA-256 release verification, and **18 automated Vitest tests**.
+
+---
+
+## 🏗️ System Architecture (`v1.0.0`)
+
+```mermaid
+flowchart TB
+    subgraph UI["Chromium 32-Bit GPU Desktop Layer (React 19 + Tailwind v4 + Framer Motion)"]
+        Island["Aura Island (Top Bezel y = 0)<br/>Concave NotchEars • Click-Through (forward: true)<br/>3 Live Aura Cores (60 FPS Canvas / HUD / Neural)"]
+        Central["Central Aura Studio<br/>Appearance • AI Studio • Skills • 4-Step Tour"]
+        Tray["System Tray & Global Shortcuts<br/>(Alt+Space • Ctrl+Shift+Space Dictation)"]
+    end
+
+    subgraph Main["Electron Main Process (TypeScript)"]
+        IPC["Typed ContextBridge IPC & Transactional WorkspaceStore"]
+        Vault["Windows DPAPI Secret Vault (safeStorage)<br/>+ Screen Privacy Guard & Secret Redactor"]
+        Loopback["Loopback Agent API (127.0.0.1:47831)<br/>REST + SSE • timingSafeEqual Bearer Auth"]
+        Updater["SemVer + SHA-256 Release Verifier"]
+    end
+
+    subgraph Brain["3-Tier Hybrid Jarvis Engine"]
+        Reflex["Tier 3: Deterministic Reflex Router (< 10 ms)"]
+        Gemini["Tier 1: Google Gemini 4 Hydrogen (@google/genai)<br/>Compositional Tool Calling • Transcribe-1 • TTS"]
+        Ollama["Tier 2: Local Ollama Fallback (127.0.0.1:11434 • qwen2.5:3b)"]
+    end
+
+    subgraph Native["Persistent C# Native Sidecar (aura-win-bridge.exe • < 5 ms JSON-RPC)"]
+        GSMTC["WinRT GSMTC Media<br/>Spotify/YouTube + Cover Palette"]
+        Telemetry["Hardware & Processes<br/>CPU • RAM • NVIDIA RTX GPU + Downloads"]
+        DisplayAudio["WMI + DDC/CI Brightness<br/>& CoreAudio Master/Mic"]
+        SendInput["Win32 SendInput Unicode<br/>Universal Cursor Dictation"]
+    end
+
+    Island <--> IPC
+    Central <--> IPC
+    Tray <--> IPC
+    Loopback <--> IPC
+    IPC <--> Vault
+    IPC <--> Updater
+    IPC <--> Reflex
+    Reflex --> Gemini
+    Gemini -.->|"Offline Fallback"| Ollama
+    IPC <-->|"stdio JSON-RPC"| Native
+    Brain --> IPC
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Desktop Shell & UI** | `Electron 34` · `React 19` · `TypeScript 5.7` · `Tailwind CSS v4` · `Framer Motion 12` · `HTML5 Canvas 60 FPS` |
+| **Windows Native Interop** | `C# (.NET Framework 4.8 csc.exe)` · `WinRT GSMTC` · `Win32 P/Invoke (DDC/CI, SendInput, Fullscreen)` · `WMI` · `CoreAudio` · `nvidia-smi` |
+| **Hybrid AI & Voice** | `@google/genai` (`gemini-4-hydrogen`, `gemini-transcribe-1`, `gemini-3.8-flash-lite-tts`) · `Ollama (qwen2.5:3b)` · `<10ms Reflex Router` |
+| **Security & Local API** | `Windows DPAPI (safeStorage)` · `Screen Vision Privacy Guard` · `127.0.0.1 REST + SSE` · `crypto.timingSafeEqual` · `SHA-256 Checksums` |
+| **Packaging & Quality** | `electron-builder (NSIS x64)` · `Multi-DPI .ico Generator` · `Vitest (18 Unit Tests)` · `GitHub Actions` · `GitHub Pages` |
+
+---
+
+Built by **[Murillo de Jesus](https://github.com/murillodejesus)** • *Learn by Practice!*

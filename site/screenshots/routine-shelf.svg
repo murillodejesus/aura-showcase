@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" rx="20" fill="#060a14"/>
+  <rect x="1" y="1" width="798" height="478" rx="19" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="68" y="34" width="664" height="372" rx="30" fill="#0a1222" stroke="#38bdf8" stroke-opacity="0.32"/>
+
+  <!-- 3 Daily Productivity Widgets Side by Side -->
+  <!-- Pomodoro + 20-20-20 -->
+  <g transform="translate(96, 68)">
+    <rect width="192" height="304" rx="20" fill="#0f192e" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="96" y="34" text-anchor="middle" fill="#f59e0b" font-family="JetBrains Mono,Consolas,monospace" font-size="11" font-weight="700">POMODORO &amp; 20-20-20</text>
+    <circle cx="96" cy="126" r="56" stroke="#1e293b" stroke-width="8"/>
+    <circle cx="96" cy="126" r="56" stroke="#f59e0b" stroke-width="8" stroke-dasharray="275 360" stroke-linecap="round"/>
+    <text x="96" y="134" text-anchor="middle" fill="#ffffff" font-family="JetBrains Mono,Consolas,monospace" font-size="24" font-weight="700">19:42</text>
+    <text x="96" y="216" text-anchor="middle" fill="#94a3b8" font-family="Inter,Segoe UI,sans-serif" font-size="12">4 Focus Cycles Today 🔥</text>
+    <rect x="36" y="242" width="120" height="34" rx="17" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="96" y="264" text-anchor="middle" fill="#fbbf24" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700">25' Deep Focus</text>
+  </g>
+
+  <!-- Hydration Wave Glass -->
+  <g transform="translate(304, 68)">
+    <rect width="192" height="304" rx="20" fill="#0f192e" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="96" y="34" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono,Consolas,monospace" font-size="11" font-weight="700">SMART HYDRATION</text>
+    <rect x="58" y="64" width="76" height="118" rx="14" fill="#08101f" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="61" y="106" width="70" height="73" rx="11" fill="#0ea5e9" fill-opacity="0.55"/>
+    <text x="96" y="214" text-anchor="middle" fill="#f8fafc" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="700">1750 / 2500 ml</text>
+    <rect x="36" y="242" width="120" height="34" rx="17" fill="#38bdf8"/>
+    <text x="96" y="264" text-anchor="middle" fill="#04121f" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="800">+ 250 ml</text>
+  </g>
+
+  <!-- Natural Tasks & Persistent Dropzone Shelf -->
+  <g transform="translate(512, 68)">
+    <rect width="192" height="304" rx="20" fill="#0f192e" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="96" y="34" text-anchor="middle" fill="#34d399" font-family="JetBrains Mono,Consolas,monospace" font-size="11" font-weight="700">TASKS &amp; DROPZONE</text>
+    <rect x="16" y="54" width="160" height="44" rx="11" fill="#17233d"/>
+    <text x="28" y="74" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">✓ Review architecture</text>
+    <text x="28" y="90" fill="#34d399" font-family="JetBrains Mono,Consolas,monospace" font-size="10">Alarm • 16:30 (+10m snooze)</text>
+
+    <rect x="16" y="108" width="160" height="44" rx="11" fill="#17233d"/>
+    <text x="28" y="128" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">○ Coffee break in 15m</text>
+    <text x="28" y="144" fill="#fbbf24" font-family="JetBrains Mono,Consolas,monospace" font-size="10">Parsed PT-BR time</text>
+
+    <rect x="16" y="168" width="160" height="114" rx="14" fill="#08101f" stroke="#22d3ee" stroke-opacity="0.35" stroke-dasharray="5 4"/>
+    <text x="96" y="206" text-anchor="middle" fill="#e2e8f0" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700">📥 Persistent Shelf</text>
+    <text x="96" y="228" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono,Consolas,monospace" font-size="10">report-q4.pdf</text>
+    <text x="96" y="248" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono,Consolas,monospace" font-size="10">architecture.png</text>
+  </g>
+  <text x="400" y="446" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono,Consolas,monospace" font-size="12">Natural PT-BR Time Parser ("em 15m", "às 16:30") • Fullscreen Auto-Mute • Real Windows File Paths</text>
+</svg>

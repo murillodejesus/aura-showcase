@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="mBg" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070913"/>
+      <stop offset="100%" stop-color="#130b24"/>
+    </linearGradient>
+    <linearGradient id="islandTint" x1="120" y1="36" x2="680" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1136"/>
+      <stop offset="55%" stop-color="#0d162c"/>
+      <stop offset="100%" stop-color="#090d1a"/>
+    </linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#mBg)"/>
+  <rect x="1" y="1" width="798" height="478" rx="19" stroke="#ffffff" stroke-opacity="0.08"/>
+  <!-- Expanded Island Media View -->
+  <rect x="100" y="34" width="600" height="372" rx="34" fill="url(#islandTint)" stroke="#e879f9" stroke-opacity="0.38" stroke-width="1.5"/>
+  <!-- Album Cover -->
+  <g transform="translate(138, 76)">
+    <rect width="124" height="124" rx="22" fill="url(#art)"/>
+    <circle cx="62" cy="62" r="32" fill="#090d1a" fill-opacity="0.55"/>
+    <circle cx="62" cy="62" r="10" fill="#f8fafc"/>
+  </g>
+  <!-- Metadata -->
+  <text x="288" y="102" fill="#f472b6" font-family="JetBrains Mono,Consolas,monospace" font-size="11" font-weight="700">WINRT GSMTC • SPOTIFY SESSION</text>
+  <text x="288" y="134" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="24" font-weight="800">Midnight City</text>
+  <text x="288" y="160" fill="#cbd5e1" font-family="Inter,Segoe UI,sans-serif" font-size="15">M83 • Hurry Up, We're Dreaming</text>
+  <!-- Progress Bar -->
+  <rect x="288" y="182" width="370" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="288" y="182" width="234" height="7" rx="3.5" fill="#e879f9"/>
+  <circle cx="522" cy="185.5" r="6" fill="#ffffff"/>
+  <text x="288" y="206" fill="#94a3b8" font-family="JetBrains Mono,Consolas,monospace" font-size="11">02:34</text>
+  <text x="626" y="206" fill="#94a3b8" font-family="JetBrains Mono,Consolas,monospace" font-size="11">04:03</text>
+
+  <!-- Synced Lyrics Box -->
+  <rect x="138" y="226" width="524" height="106" rx="18" fill="#050812" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="400" y="254" text-anchor="middle" fill="#64748b" font-family="Inter,Segoe UI,sans-serif" font-size="13">Waiting in a car, waiting for a ride in the dark</text>
+  <text x="400" y="284" text-anchor="middle" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="17" font-weight="700">♪ The night city grows, look and see her eyes, they glow ♪</text>
+  <text x="400" y="314" text-anchor="middle" fill="#94a3b8" font-family="Inter,Segoe UI,sans-serif" font-size="13">Waiting in a car, waiting for a ride in the dark</text>
+
+  <!-- Controls -->
+  <g transform="translate(310, 350)">
+    <rect x="0" y="0" width="44" height="34" rx="17" fill="#ffffff" fill-opacity="0.07"/>
+    <text x="22" y="22" text-anchor="middle" fill="#e2e8f0" font-family="Inter,Segoe UI,sans-serif" font-size="14">⏮</text>
+    <rect x="62" y="-3" width="56" height="40" rx="20" fill="#e879f9"/>
+    <text x="90" y="23" text-anchor="middle" fill="#090d1a" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="800">⏸</text>
+    <rect x="136" y="0" width="44" height="34" rx="17" fill="#ffffff" fill-opacity="0.07"/>
+    <text x="158" y="22" text-anchor="middle" fill="#e2e8f0" font-family="Inter,Segoe UI,sans-serif" font-size="14">⏭</text>
+  </g>
+  <text x="400" y="446" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono,Consolas,monospace" font-size="12">Dominant Cover Palette Extraction • Synced LRC Lyrics (lrclib) • Zero Paid API Key Required</text>
+</svg>

@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura v1.0.0 — Windows Dynamic Island &amp; Personal Jarvis AI | Architecture &amp; Live Simulator</title>
+    <meta
+      name="description"
+      content="Public architecture showcase and interactive browser simulator for Aura v1.0.0 — a native Windows 10/11 Dynamic Island &amp; Hybrid Jarvis AI Agent built with Electron 34, React 19, TypeScript, a persistent C#/WinRT/CoreAudio native sidecar, Gemini 4 Hydrogen + Ollama local fallback, DPAPI vault, and NSIS .exe installer."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Au<span class="brand-neon">ra</span></span>
+          <span class="version-tag">v1.0.0</span>
+        </a>
+
+        <nav class="header-nav" aria-label="Section links">
+          <a href="#island-stage" class="nav-link" data-i18n="navSim">Live Island</a>
+          <a href="#gallery" class="nav-link" data-i18n="navScreens">Modules</a>
+          <a href="#architecture" class="nav-link" data-i18n="navArch">Architecture</a>
+          <a href="#features" class="nav-link" data-i18n="navFeatures">Features</a>
+          <a href="#roadmap" class="nav-link" data-i18n="navRoadmap">Roadmap</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language switch">
+            <button type="button" id="lang-en" class="active" data-lang="en">EN</button>
+            <button type="button" id="lang-pt" data-lang="pt">PT-BR</button>
+          </div>
+          <a
+            href="https://github.com/murillodejesus/aura-showcase"
+            target="_blank"
+            rel="noreferrer"
+            class="nav-link"
+          >
+            GitHub
+          </a>
+          <a
+            id="mypocket-nav-link"
+            href="https://murillodejesus.github.io/mypocket-showcase/"
+            target="_blank"
+            rel="noreferrer"
+            class="nav-cta"
+            data-i18n="companionCta"
+          >
+            MyPocket Case Study
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="eyebrow">
+              VERSION 1.0.0 • WINDOWS 10/11 DYNAMIC ISLAND &amp; HYBRID JARVIS AI • PRIVATE PRODUCTION REPO
+            </p>
+            <h1 data-i18n="heroTitle">
+              A living Dynamic Island and personal Jarvis agent engineered natively for Windows
+            </h1>
+            <p class="lead" data-i18n="heroLead">
+              Aura transforms the top bezel of Windows 10/11 into a 32-bit transparent, spring-animated Dynamic Island powered by a persistent &lt;5ms C#/WinRT/CoreAudio native sidecar and a 3-tier hybrid AI brain (Gemini 4 Hydrogen + local Ollama fallback + &lt;10ms offline reflex router) — controlling Spotify with adaptive album palettes, RTX GPU telemetry, multi-monitor DDC/CI brightness, natural reminders, global cursor dictation, and external coding agents.
+            </p>
+
+            <div class="hero-metrics">
+              <div class="metric">
+                <span class="metric-val">v1.0.0</span>
+                <span class="metric-lbl" data-i18n="m1">
+                  NSIS .exe Installer + SHA-256 Updater + 18 Vitest Tests
+                </span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">&lt; 5 ms</span>
+                <span class="metric-lbl" data-i18n="m2">
+                  Persistent C# WinRT / CoreAudio / DDC-CI / RTX GPU Sidecar
+                </span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">3-Tier</span>
+                <span class="metric-lbl" data-i18n="m3">
+                  Gemini 4 Hydrogen + Ollama Local + DPAPI &amp; Vision Guard
+                </span>
+              </div>
+            </div>
+
+            <div class="hero-cta-row">
+              <a href="#island-stage" class="btn-primary" data-i18n="exploreSim">
+                Test Interactive Island Below
+              </a>
+              <a href="#architecture" class="btn-secondary" data-i18n="inspectArch">
+                Inspect Architecture &amp; Security
+              </a>
+            </div>
+
+            <div class="ai-clarity-box">
+              <strong data-i18n="aiClarityTitle">Zero-compromise native engineering:</strong>
+              <span data-i18n="aiClarityBody">
+                Built from ground-up reverse engineering to overcome 1-bit Tkinter transparency limits and heavy C++/Rust build chains — combining Chromium 32-bit GPU alpha compositing, surgical click-through (setIgnoreMouseEvents with forward: true), automatic 0% idle GPU suspension in fullscreen games, and Windows DPAPI secret encryption.
+              </span>
+            </div>
+          </div>
+
+          <!-- Interactive Live Aura Dynamic Island Browser Simulator -->
+          <div class="simulator-wrapper" id="island-stage">
+            <div class="sim-toolbar" aria-label="Aura Simulator Controls">
+              <div class="sim-toolbar-group">
+                <span class="sim-toolbar-label" data-i18n="simCoreLabel">Aura Core:</span>
+                <button type="button" class="sim-chip active" data-core="orb">Orbe Prisma</button>
+                <button type="button" class="sim-chip" data-core="hud">Visor Jarvis</button>
+                <button type="button" class="sim-chip" data-core="line">Linha Neural</button>
+              </div>
+
+              <div class="sim-toolbar-group">
+                <span class="sim-toolbar-label" data-i18n="simThemeLabel">Accent:</span>
+                <button type="button" class="theme-dot active" data-theme="aurora" aria-label="Aurora Cyan" style="--dot:#22d3ee"></button>
+                <button type="button" class="theme-dot" data-theme="amber" aria-label="Solar Amber" style="--dot:#f59e0b"></button>
+                <button type="button" class="theme-dot" data-theme="emerald" aria-label="Emerald Matrix" style="--dot:#10b981"></button>
+                <button type="button" class="theme-dot" data-theme="crimson" aria-label="Crimson Nova" style="--dot:#f43f5e"></button>
+              </div>
+
+              <div class="sim-toolbar-group">
+                <button type="button" id="sim-toggle-expand" class="sim-action-btn" data-i18n="simToggleOpen">
+                  Collapse / Expand Island
+                </button>
+                <button type="button" id="sim-trigger-agent" class="sim-action-btn accent" data-i18n="simTriggerHook">
+                  ⚡ Simulate Agent Webhook
+                </button>
+              </div>
+            </div>
+
+            <!-- Simulated Windows 11 Top Screen Stage -->
+            <div class="win-monitor" id="win-monitor">
+              <div class="win-wallpaper" id="win-wallpaper"></div>
+              <div class="win-top-bezel"></div>
+
+              <!-- Top-Docked Aura Dynamic Island -->
+              <div class="aura-island-anchor">
+                <svg class="notch-ear left" viewBox="0 0 18 18" aria-hidden="true">
+                  <path d="M18 0 H0 Q18 0 18 18 Z" fill="currentColor" />
+                </svg>
+
+                <div class="aura-island expanded" id="aura-island" role="region" aria-label="Interactive Aura Dynamic Island">
+                  <!-- Collapsed / Top Header Bar -->
+                  <div class="island-top-bar" id="island-top-bar" title="Click to expand or collapse Aura Island">
+                    <div class="island-left-cluster">
+                      <div class="aura-core-mount" id="aura-core-mount">
+                        <canvas id="aura-core-canvas" width="56" height="56" aria-hidden="true"></canvas>
+                        <div class="aura-hud-core" id="aura-hud-core" hidden aria-hidden="true">
+                          <span class="hud-ring outer"></span>
+                          <span class="hud-ring inner"></span>
+                          <span class="hud-diamond"></span>
+                        </div>
+                        <div class="aura-line-core" id="aura-line-core" hidden aria-hidden="true">
+                          <span class="line-pulse"></span>
+                        </div>
+                      </div>
+                      <span class="island-status-pill" id="island-status-text">Midnight City • M83</span>
+                    </div>
+
+                    <div class="island-right-cluster">
+                      <span class="island-pomo-badge" id="island-pomo-badge">25:00</span>
+                      <div class="mini-eq playing" id="mini-eq" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span>
+                      </div>
+                      <span class="island-clock" id="island-clock">17:50</span>
+                    </div>
+                  </div>
+
+                  <!-- Toast Banner inside Island (Agent webhooks / Reminders / Downloads) -->
+                  <div class="island-toast" id="island-toast" hidden></div>
+
+                  <!-- Expanded Body -->
+                  <div class="island-body" id="island-body">
+                    <div class="island-tabs" role="tablist" aria-label="Aura Island pages">
+                      <button type="button" role="tab" aria-selected="true" class="island-tab active" data-tab="ai" data-i18n="iTabAi">🧠 Jarvis AI</button>
+                      <button type="button" role="tab" aria-selected="false" class="island-tab" data-tab="media" data-i18n="iTabMedia">🎵 Media</button>
+                      <button type="button" role="tab" aria-selected="false" class="island-tab" data-tab="pc" data-i18n="iTabPc">🖥 My PC</button>
+                      <button type="button" role="tab" aria-selected="false" class="island-tab" data-tab="display" data-i18n="iTabDisplay">☀ Display &amp; Sound</button>
+                      <button type="button" role="tab" aria-selected="false" class="island-tab" data-tab="focus" data-i18n="iTabFocus">⏱ Focus &amp; Water</button>
+                      <button type="button" role="tab" aria-selected="false" class="island-tab" data-tab="tasks" data-i18n="iTabTasks">✅ Tasks &amp; Shelf</button>
+                    </div>
+
+                    <div class="island-panel" id="island-panel"></div>
+                  </div>
+                </div>
+
+                <svg class="notch-ear right" viewBox="0 0 18 18" aria-hidden="true">
+                  <path d="M0 0 H18 Q0 0 0 18 Z" fill="currentColor" />
+                </svg>
+              </div>
+
+              <!-- Subtle Desktop Hint Cards Behind Island -->
+              <div class="win-desktop-hints">
+                <div class="desktop-hint-pill">
+                  <span class="hint-key">Alt + Space</span>
+                  <span data-i18n="hintToggle">Summon Aura Island</span>
+                </div>
+                <div class="desktop-hint-pill">
+                  <span class="hint-key">Ctrl + Shift + Space</span>
+                  <span data-i18n="hintDictate">Universal Win32 Cursor Dictation</span>
+                </div>
+                <div class="desktop-hint-pill">
+                  <span class="hint-key">127.0.0.1:47831</span>
+                  <span data-i18n="hintApi">Loopback REST + SSE Agent Hook</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- What's in v1.0.0 Highlight Banner -->
+      <section class="section section-highlight" id="whats-new">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill-badge" data-i18n="newBadge">PRODUCTION RELEASE • v1.0.0</span>
+            <h2 data-i18n="newTitle">Engineered Across 5 Phases (v0.1.0 → v1.0.0)</h2>
+            <p data-i18n="newSubtitle">
+              From 32-bit GPU Dynamic Island geometry and a native C# WinRT sidecar to compositional Gemini 4 + Ollama Jarvis execution and SHA-256 verified Windows NSIS packaging.
+            </p>
+          </div>
+
+          <div class="release-grid">
+            <article class="release-card">
+              <div class="release-icon">✦</div>
+              <h3 data-i18n="r1Title">3 Live Aura Cores &amp; Concave Notch</h3>
+              <p data-i18n="r1Body">
+                Switch anytime between Orbe Prisma (60 FPS Canvas plasma), Visor Jarvis (HUD rings), and Linha Neural — docked at y = 0 with surgical click-through and 0% idle GPU in fullscreen games.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">🎵</div>
+              <h3 data-i18n="r2Title">WinRT GSMTC Spotify &amp; Synced Lyrics</h3>
+              <p data-i18n="r2Body">
+                Controls Spotify, YouTube, and Apple Music natively without paid API keys, extracting dominant album cover colors to tint the Island alongside live lrclib synced lyrics.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">🖥</div>
+              <h3 data-i18n="r3Title">RTX GPU Telemetry, DDC/CI &amp; CoreAudio</h3>
+              <p data-i18n="r3Body">
+                Persistent C# sidecar reads CPU, RAM, NVIDIA RTX % / °C / VRAM, focuses or closes apps, safely organizes Downloads, and drives internal WMI + external DDC/CI monitor brightness &amp; audio.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">🧠</div>
+              <h3 data-i18n="r4Title">3-Tier Hybrid Jarvis AI Brain</h3>
+              <p data-i18n="r4Body">
+                Combines Gemini 4 Hydrogen multi-step function calling (0% local VRAM load) with automatic offline fallback to local Ollama (qwen2.5:3b) and a &lt;10ms deterministic PT-BR reflex router.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">🎙</div>
+              <h3 data-i18n="r5Title">Universal Cursor Dictation &amp; Screen Guard</h3>
+              <p data-i18n="r5Body">
+                Press Ctrl+Shift+Space to transcribe speech directly into any active Windows app via Unicode SendInput (preserving clipboard), plus on-demand screen vision that auto-blocks banking &amp; password windows.
+              </p>
+            </article>
+            <article class="release-card">
+              <div class="release-icon">📦</div>
+              <h3 data-i18n="r6Title">NSIS Installer, DPAPI &amp; Local Agent API</h3>
+              <p data-i18n="r6Body">
+                User-level Aura-Setup-1.0.0-x64.exe with multi-DPI icon, 4-step interactive tour, SHA-256 updater, Windows DPAPI secret vault, and loopback REST/SSE hooks for Antigravity, Claude Code &amp; Cursor.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual Modules Gallery -->
+      <section class="section" id="gallery">
+        <div class="container">
+          <div class="section-head gallery-head">
+            <div>
+              <h2 data-i18n="galTitle">Obsidian &amp; Aurora Glass Modules</h2>
+              <p data-i18n="galSubtitle">
+                100% demo-mode architecture views (zero personal data) — click any card to inspect full screen.
+              </p>
+            </div>
+            <div class="gallery-filters" role="tablist" aria-label="Filter modules">
+              <button type="button" class="filter-btn active" data-filter="all" data-i18n="fltAll">All (6)</button>
+              <button type="button" class="filter-btn" data-filter="island" data-i18n="fltIsland">Island &amp; Media</button>
+              <button type="button" class="filter-btn" data-filter="pc" data-i18n="fltPc">Hardware &amp; Routine</button>
+              <button type="button" class="filter-btn" data-filter="ai" data-i18n="fltAi">Jarvis AI &amp; API</button>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- Interactive Architecture & Security Explorer -->
+      <section class="section" id="architecture">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="archTitle">Interactive Architecture &amp; Security Explorer</h2>
+            <p data-i18n="archSubtitle">
+              Select any layer of the Aura v1.0.0 desktop stack to inspect real IPC boundaries, Win32/WinRT native interop, DPAPI encryption, and hybrid AI orchestration.
+            </p>
+          </div>
+
+          <div class="pipeline-steps" role="tablist" aria-label="Architecture layers">
+            <button type="button" role="tab" aria-selected="true" class="pipeline-btn active" data-stage="island">
+              <span class="step-num">01</span>
+              <span class="step-title" data-i18n="stepIsland">32-Bit Click-Through</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="bridge">
+              <span class="step-num">02</span>
+              <span class="step-title" data-i18n="stepBridge">C# WinRT Sidecar</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="jarvis">
+              <span class="step-num">03</span>
+              <span class="step-title" data-i18n="stepJarvis">3-Tier Jarvis Brain</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="security">
+              <span class="step-num">04</span>
+              <span class="step-title" data-i18n="stepSecurity">DPAPI &amp; Vision Guard</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="pipeline-btn" data-stage="api">
+              <span class="step-num">05</span>
+              <span class="step-title" data-i18n="stepApi">Local API &amp; NSIS</span>
+            </button>
+          </div>
+
+          <div class="stage-detail" id="stage-detail"></div>
+        </div>
+      </section>
+
+      <!-- Complete Feature Ecosystem -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="featTitle">Complete Desktop &amp; Agent Ecosystem</h2>
+            <p data-i18n="featSubtitle">
+              Designed to make everyday Windows control, deep focus, and AI automation effortless from the top edge of your screen.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3 data-i18n="f1Title">Zero-Flicker Windowing &amp; Multi-Window Sync</h3>
+              <p data-i18n="f1Body">
+                Synchronizes two frameless Chromium windows: Aura Island (y = 0 overlay with concave NotchEars and dynamic click-through) and Central Aura (full studio for appearance, AI keys, skills, history, and onboarding tour).
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 data-i18n="f2Title">Adaptive Media Center &amp; Live Lyrics</h3>
+              <p data-i18n="f2Body">
+                Reads active Windows GSMTC media sessions in real time, interpolates timeline progress at 60 FPS, tints the Island with dominant album colors, renders a mini equalizer when collapsed, and fetches synced LRC lyrics.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 data-i18n="f3Title">Hardware Gauges, Process Focus &amp; Downloads</h3>
+              <p data-i18n="f3Body">
+                Monitors Intel/AMD CPU, system RAM, and NVIDIA RTX GPU load/temp/VRAM, switches to an active window manager with 1-click focus or safe close, and organizes Downloads into clean folders without overwriting files.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 data-i18n="f4Title">Natural PT-BR Reminders, Focus &amp; Dropzone</h3>
+              <p data-i18n="f4Body">
+                Parses expressions like "Café em 15m" or "Reunião às 16:30" into crystal-chime alarms with +10m snooze, runs Pomodoro + 20-20-20 eye breaks + hydration nudges (auto-muted in fullscreen), and persists real file paths on the Shelf.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 data-i18n="f5Title">Compositional Jarvis Skills &amp; Voice</h3>
+              <p data-i18n="f5Body">
+                Chains 10+ native skills in a single voice or text turn (Gmail, YouTube, app launcher, media, brightness, volume, tasks, hydration, Downloads, memory, protected screen vision) with neural PT-BR TTS &amp; Unicode cursor dictation.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 data-i18n="f6Title">Local-First Privacy &amp; Coding Agent Hooks</h3>
+              <p data-i18n="f6Body">
+                API keys stay encrypted on disk via Windows DPAPI (safeStorage), sensitive window titles block screen capture before encoding, and the 127.0.0.1:47831 bearer-authenticated REST/SSE server receives live status from coding agents.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Version Timeline & OpenJarvis Roadmap -->
+      <section class="section" id="roadmap">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="roadTitle">Engineering Evolution &amp; OpenJarvis Roadmap</h2>
+            <p data-i18n="roadSubtitle">
+              Structured phase-by-phase delivery with automated Vitest verification at every milestone.
+            </p>
+          </div>
+
+          <div class="timeline" id="timeline-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          <strong>Murillo de Jesus</strong> — <span data-i18n="footerLoc">São Bento do Sul, SC, Brazil</span> • <em>Learn by Practice!</em> • <code>Aura v1.0.0</code>
+        </p>
+        <div class="footer-links">
+          <a href="https://github.com/murillodejesus" target="_blank" rel="noreferrer" data-i18n="footerGithub">GitHub Profile</a>
+          <a href="https://www.linkedin.com/in/murillo-de-jesus" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a id="mypocket-footer-link" href="https://murillodejesus.github.io/mypocket-showcase/" target="_blank" rel="noreferrer" data-i18n="footerCompanion">MyPocket Showcase</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal for full-size module cards -->
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Module preview">
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-panel">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+        <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous">‹</button>
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" />
+          <div class="lightbox-caption">
+            <strong id="lightbox-title"></strong>
+            <span id="lightbox-desc"></span>
+          </div>
+        </div>
+        <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="Next">›</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
