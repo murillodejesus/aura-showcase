@@ -92,6 +92,10 @@ const copy = {
     roadTitle: "Engineering Evolution & OpenJarvis Roadmap",
     roadSubtitle:
       "Structured phase-by-phase delivery with automated Vitest verification at every milestone.",
+    aura2Badge: "NEXT WAVE • AURA 2.0 ROADMAP (v1.2 → v2.0)",
+    aura2Title: "Upcoming Evolution: Living Core, Jarvis Computer-Use Pilot & Native Ecosystem",
+    aura2Subtitle:
+      "Five planned milestones expanding Aura from a smart Dynamic Island into a semi-autonomous Windows desktop agent.",
     footerLoc: "São Bento do Sul, SC, Brazil",
     footerGithub: "GitHub Profile",
     footerCompanion: "MyPocket Showcase",
@@ -189,6 +193,10 @@ const copy = {
     roadTitle: "Evolução de Engenharia & Roadmap OpenJarvis",
     roadSubtitle:
       "Entregas estruturadas fase a fase com validação automatizada em Vitest a cada marco.",
+    aura2Badge: "PRÓXIMA ONDA • ROADMAP AURA 2.0 (v1.2 → v2.0)",
+    aura2Title: "Evolução Planejada: Núcleo Vivo, Jarvis Pilot & Ecossistema Nativo",
+    aura2Subtitle:
+      "Cinco marcos planejados para evoluir a Aura de uma Ilha Dinâmica inteligente para um agente desktop semi-autônomo no Windows.",
     footerLoc: "São Bento do Sul, SC, Brasil",
     footerGithub: "Perfil no GitHub",
     footerCompanion: "Showcase MyPocket",
@@ -531,15 +539,138 @@ const timelineData = [
     },
   },
   {
-    ver: "v1.1+ • Next Evolution",
+    ver: "v1.2 → v2.0 • Aura 2.0",
     state: "next",
     en: {
-      title: "Full OpenJarvis Routines & Calendar Countdowns",
-      desc: "Direct Google Calendar / Gmail OAuth countdown pills on the collapsed notch, contextual modes (Work / Cinema / Study), and 1-click multi-step workflow approvals.",
+      title: "Living Visuals, Jarvis Pilot & Full Ecosystem",
+      desc: "5 planned releases (Phases 7–11): cursor-tracking core & OSD, semi-autonomous desktop UI Automation/Vision Pilot, multi-AI & official WhatsApp Desktop, 3-in-1 shelf & Voice Pro.",
     },
     pt: {
-      title: "Rotinas OpenJarvis & Contagem de Reuniões",
-      desc: "Contagem regressiva de reuniões do Google Calendar e resumo Gmail direto na pílula recolhida, modos contextuais (Trabalho / Cinema / Estudo) e fluxos autônomos.",
+      title: "Visual Vivo, Jarvis Pilot & Ecossistema Completo",
+      desc: "5 entregas planejadas (Fases 7–11): núcleo seguindo o mouse e OSD, Jarvis Pilot semi-autônomo no PC, multi-IA e WhatsApp Desktop oficial, Estante 3-em-1 e Voz Pro.",
+    },
+  },
+];
+
+const aura2Phases = [
+  {
+    ver: "Phase 7 • v1.2",
+    featured: false,
+    en: {
+      badge: "Next Up",
+      title: "Living Visuals 2.0, Immersive Spotify, Tactile Audio & OSD",
+      desc: "Elevates everyday visual craft and physical responsiveness across the collapsed notch and expanded Island.",
+      bullets: [
+        "Contextual startup greeting ('Good morning / afternoon / evening') plus 60 FPS global mouse cursor tracking across Orbe Prisma, Visor Jarvis & Linha Neural.",
+        "Organic WebAudio 'puf/pop' foley feedback, Spotify deep cover tinting with live synced lyrics inside the collapsed notch, and side-by-side karaoke mode.",
+        "Auto-close slider (1s–10s, default 2s), mouse-wheel page switching, Ctrl+Click instant collapse, slim maximized-window bar & system OSD pills (Volume, Brightness, Caps, Battery, Wi-Fi, Screenshot).",
+      ],
+    },
+    pt: {
+      badge: "Próxima Entrega",
+      title: "Visual Vivo 2.0, Spotify Imersivo, Som Tátil & OSD",
+      desc: "Eleva o encanto visual e a resposta tátil no dia a dia, tanto na ilha pequena recolhida quanto aberta.",
+      bullets: [
+        "Saudação contextual ao iniciar ('Bom dia / Boa tarde / Boa noite') e rastreamento global do mouse a 60 FPS no Orbe Prisma, Visor Jarvis e Linha Neural.",
+        "Micro-áudio tátil WebAudio ('puf/pop'), cor profunda da capa do Spotify com letra sincronizada ao vivo na ilha fechada e modo karaokê lado a lado.",
+        "Slider 'Fechar sozinho' (1s–10s, padrão 2s), troca de página pela rodinha, Ctrl+clique para recolher, modo tracinho em janela maximizada e avisos OSD (Volume, Brilho, Caps, Bateria, Wi-Fi e Print).",
+      ],
+    },
+  },
+  {
+    ver: "Phase 8 • v1.4",
+    featured: true,
+    en: {
+      badge: "Flagship • Moved Earlier",
+      title: "Semi-Autonomous 'Aura Jarvis Pilot' (Desktop Computer-Use)",
+      desc: "Upgrades Aura from fixed shortcuts to a genuine Windows desktop operator — safely launching any installed program, clicking controls, typing, and chaining multi-step tasks.",
+      bullets: [
+        "Live Windows installed-app indexer (Start Menu, Registry & UWP/Store apps) plus dual execution engine: native System.Windows.Automation tree + Gemini 4 Vision Computer-Use (Win32 SendInput).",
+        "Transparent step-by-step execution HUD right on the Island (e.g., '1/3 Launching app → 2/3 Navigating → 3/3 Confirming').",
+        "Smart semi-autonomous guardrails: freely launches apps & controls media, requires 1-click Island confirmation for sending messages or deleting files, blocks banking/password windows, and includes an instant Esc Kill-Switch.",
+      ],
+    },
+    pt: {
+      badge: "Destaque 2.0 • Antecipada",
+      title: "Agente Semi-Autônomo 'Aura Jarvis Pilot' (Controle do PC)",
+      desc: "Evolui a Aura de atalhos fixos para um operador real do Windows — abrindo qualquer app instalado, clicando em botões, digitando e encadeando tarefas multi-etapas com segurança.",
+      bullets: [
+        "Catálogo vivo de 100% dos apps instalados (Menu Iniciar, Registro e Store/UWP) + motor duplo: árvore nativa System.Windows.Automation + Gemini 4 Vision Computer-Use via Win32 SendInput.",
+        "HUD transparente passo a passo na Ilha ('1/3 Abrindo app → 2/3 Buscando → 3/3 Confirmando').",
+        "Guarda semi-autônoma inteligente: abre apps e controla mídia direto; pede 1 clique na Ilha para enviar mensagens ou excluir arquivos; bloqueia bancos/senhas e traz Kill-Switch instantâneo na tecla Esc.",
+      ],
+    },
+  },
+  {
+    ver: "Phase 9 • v1.6",
+    featured: false,
+    en: {
+      badge: "Ecosystem & Safety",
+      title: "Multi-AI Vault, 1-Click Agent Hooks & Official WhatsApp Desktop",
+      desc: "Unifies cloud/local LLMs, coding-agent approvals, and zero-ban messaging directly inside Aura Island.",
+      bullets: [
+        "Expanded Windows DPAPI vault: Gemini 4, Anthropic Claude, OpenAI, OpenRouter + 1-click Ollama (:11434) & LM Studio (:1234) with quick model switcher above chat.",
+        "1-click hook installer with diff preview/backup & Allow/Deny buttons on the Island for Antigravity, Claude Code, Cursor, Codex & Gemini CLI, plus GitHub/Vercel mini-tabs.",
+        "Recommended official WhatsApp Desktop integration via WinRT UserNotificationListener (native Inline Reply) + Phase 8 UI Automation — zero unofficial QR-code gateways and zero Meta ban risk.",
+      ],
+    },
+    pt: {
+      badge: "Ecossistema Seguro",
+      title: "Cofre Multi-IA, Hooks de Agentes & WhatsApp Desktop Oficial",
+      desc: "Unifica modelos em nuvem/locais, aprovações de agentes de código e mensagens sem risco de bloqueio direto na Ilha.",
+      bullets: [
+        "Cofre Windows DPAPI expandido: Gemini 4, Anthropic Claude, OpenAI, OpenRouter + Ollama (:11434) e LM Studio (:1234) com seletor rápido de modelo no chat.",
+        "Instalador 1-clique com prévia e backup + botões Permitir/Negar na Ilha para Antigravity, Claude Code, Cursor, Codex e Gemini CLI, além de mini-abas GitHub e Vercel.",
+        "Integração oficial recomendada com o WhatsApp Desktop instalado via WinRT UserNotificationListener (Resposta Rápida Nativa) + UI Automation da Fase 8 — sem gateways não-oficiais de QR Code e zero risco de banimento.",
+      ],
+    },
+  },
+  {
+    ver: "Phase 10 • v1.8",
+    featured: false,
+    en: {
+      badge: "Daily Workflow",
+      title: "3-in-1 Smart Shelf, Google Calendar (.ics) & Shortcut Recorder",
+      desc: "Turns the top bezel into an instant staging ground for files, clipboard snippets, screenshots, and upcoming meetings.",
+      bullets: [
+        "Native drag-in & drag-out file shelf (webContents.startDrag), RAM-only history of last 12 copied items (ignoring password vaults), and live local gallery of latest 12 Screenshots.",
+        "Read-only Google Calendar .ics feed (stored in DPAPI vault) displaying 10-minute pre-meeting countdowns on the collapsed notch plus daily recurring reminders.",
+        "Quick Focus countdown timer (5/10/15/30m), hydration '-' undo & cutoff hour, °C/°F weather toggle, and visual global hotkey recorder.",
+      ],
+    },
+    pt: {
+      badge: "Produtividade",
+      title: "Estante 3-em-1, Google Agenda (.ics) & Gravador de Atalhos",
+      desc: "Transforma a borda superior em uma central instantânea de arquivos, histórico recente do Ctrl+C, prints e reuniões.",
+      bullets: [
+        "Estante com drag-in & drag-out nativo (webContents.startDrag), últimos 12 itens copiados em RAM (ignorando senhas) e radar local das últimas 12 capturas de tela.",
+        "Google Agenda (.ics) somente leitura no Cofre DPAPI exibindo contagem regressiva 10 min antes das reuniões na ilha fechada e lembretes diários recorrentes.",
+        "Timer rápido na aba Foco (5/10/15/30m), botão '-' e horário-limite na Água, alternância °C/°F no Clima e gravador visual de teclas de atalho.",
+      ],
+    },
+  },
+  {
+    ver: "Phase 11 • v2.0",
+    featured: false,
+    en: {
+      badge: "Voice Mastery",
+      title: "Voice Pro, CoreAudio Auto-Ducking, Snippets & Local Meetings",
+      desc: "Completes the Jarvis voice experience with automatic audio ducking, spoken text expansion, and bot-free meeting notes.",
+      bullets: [
+        "Automatic CoreAudio PC audio ducking/muting while speaking or dictating (restoring exact level on release), plus double-tap Hands-Free mode and microphone selector.",
+        "Custom technical vocabulary, phonetic replacements (e.g., 'cloud code' → 'Claude Code'), and spoken snippets ('my email' inserts the full block at cursor).",
+        "Local dictation stats (words, minutes saved, WPM, top apps) and bot-free meeting recorder/summarizer using mic + WASAPI loopback audio with AI action items.",
+      ],
+    },
+    pt: {
+      badge: "Voz Completa",
+      title: "Voz Pro, Auto-Ducking CoreAudio, Snippets & Reuniões Locais",
+      desc: "Coroa a experiência de voz estilo Jarvis com redução automática de áudio, atalhos falados e notas de reunião sem bot na call.",
+      bullets: [
+        "Auto-Ducking CoreAudio silenciando/baixando o som do PC enquanto você fala (e restaurando ao soltar), modo Mãos-Livres por duplo toque e seletor de microfone.",
+        "Dicionário técnico, substituições fonéticas (ex.: 'cloud code' → 'Claude Code') e snippets por voz ('meu e-mail' digita o texto inteiro no cursor).",
+        "Estatísticas locais (palavras, tempo ganho, WPM e apps mais usados) e gravador/resumidor local de chamadas (microfone + WASAPI Loopback) com checklist de tarefas.",
+      ],
     },
   },
 ];
@@ -1252,6 +1383,31 @@ function renderTimeline() {
     .join("");
 }
 
+function renderAura2Roadmap() {
+  const container = document.getElementById("aura2-grid");
+  if (!container) return;
+  const esc = (s) =>
+    String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  container.innerHTML = aura2Phases
+    .map((phase) => {
+      const loc = phase[currentLang];
+      return `
+        <article class="aura2-card ${phase.featured ? "featured" : ""}">
+          <div class="aura2-card-top">
+            <span class="aura2-tag">${esc(phase.ver)}</span>
+            <span class="aura2-pill">${esc(loc.badge)}</span>
+          </div>
+          <h4>${esc(loc.title)}</h4>
+          <p class="aura2-desc">${esc(loc.desc)}</p>
+          <ul class="aura2-bullets">
+            ${loc.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+    })
+    .join("");
+}
+
 function applyLanguage(lang) {
   currentLang = lang;
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
@@ -1282,6 +1438,7 @@ function applyLanguage(lang) {
   renderStageDetail();
   renderGallery();
   renderTimeline();
+  renderAura2Roadmap();
 }
 
 // Wire Simulator Toolbar & Tabs

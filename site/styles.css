@@ -1326,6 +1326,112 @@ input:focus-visible {
   color: var(--text-muted);
 }
 
+/* Aura 2.0 Upcoming Roadmap */
+.aura2-header {
+  margin: 48px 0 24px;
+  max-width: 780px;
+}
+
+.aura2-badge {
+  color: #e9d5ff;
+  background: rgba(168, 85, 247, 0.16);
+  border-color: rgba(168, 85, 247, 0.42);
+}
+
+.aura2-header h3 {
+  margin: 0 0 8px;
+  font-size: clamp(1.3rem, 2.3vw, 1.7rem);
+  letter-spacing: -0.02em;
+}
+
+.aura2-header p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.aura2-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.aura2-card {
+  background: linear-gradient(160deg, rgba(17, 28, 52, 0.68), rgba(10, 17, 34, 0.92));
+  border: 1px dashed rgba(168, 85, 247, 0.36);
+  border-radius: 18px;
+  padding: 20px 22px;
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.aura2-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(34, 211, 238, 0.55);
+}
+
+.aura2-card.featured {
+  grid-column: span 2;
+  background: linear-gradient(135deg, rgba(34, 211, 238, 0.09), rgba(168, 85, 247, 0.12), rgba(10, 17, 34, 0.95));
+  border: 1px solid rgba(34, 211, 238, 0.45);
+  box-shadow: 0 12px 34px rgba(34, 211, 238, 0.08);
+}
+
+.aura2-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.aura2-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.aura2-pill {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(168, 85, 247, 0.18);
+  border: 1px solid rgba(168, 85, 247, 0.38);
+  color: #e9d5ff;
+}
+
+.aura2-card.featured .aura2-pill {
+  background: rgba(34, 211, 238, 0.16);
+  border-color: rgba(34, 211, 238, 0.45);
+  color: #a5f3fc;
+}
+
+.aura2-card h4 {
+  margin: 0 0 8px;
+  font-size: 1.06rem;
+  color: var(--text);
+}
+
+.aura2-desc {
+  margin: 0 0 12px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.aura2-bullets {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.83rem;
+  color: #cbd5e1;
+}
+
+.aura2-bullets li {
+  margin-bottom: 5px;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -1447,10 +1553,14 @@ input:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .stage-detail,
+  .aura2-grid,
   .sim-routine-grid,
   .sim-tasks-layout,
   .sim-media-layout {
     grid-template-columns: 1fr;
+  }
+  .aura2-card.featured {
+    grid-column: span 1;
   }
   .sim-cover {
     width: 72px;
