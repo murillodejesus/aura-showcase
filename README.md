@@ -3,7 +3,7 @@
 
 <br />
 
-## ✦ Aura `v1.0.0` — Ilha Dinâmica & Agente Pessoal "Jarvis" para Windows (Case Study & Arquitetura)
+## ✦ Aura `v1.2.0` — Ilha Dinâmica & Agente Pessoal "Jarvis" para Windows (Case Study & Arquitetura)
 
 Este repositório é o **showcase público de arquitetura, segurança e produto** da **Aura (`v1.0.0`)** — uma **Ilha Dinâmica nativa para Windows 10/11 e Agente Pessoal Inteligente estilo Jarvis**, construída em **Electron 34 (Chromium GPU 32-bit), React 19, TypeScript, Tailwind CSS v4, Framer Motion, Sidecar Nativo Persistente em C# (.NET / WinRT / CoreAudio / Win32), Gemini 4 Hydrogen (`@google/genai`) + Ollama Local, Windows DPAPI, Vitest e NSIS**.
 
@@ -23,8 +23,8 @@ Este repositório é o **showcase público de arquitetura, segurança e produto*
 - **🎙 Ditado Universal no Cursor (`Ctrl+Shift+Space`) & Visão com Guarda Bancária:** transcrição via `gemini-transcribe-1` injetada direto no cursor de qualquer app via Win32 `SendInput` Unicode (sem sujar a área de transferência) + leitura de tela sob demanda que **bloqueia automaticamente janelas de banco, login, 2FA, `.env` e cofres de senha**.
 - **📦 Instalador NSIS `.exe`, Cofre DPAPI & API Loopback p/ Agentes:** chaves criptografadas em disco via **Windows DPAPI** (`safeStorage`), servidor `127.0.0.1:47831` REST/SSE autenticado (`timingSafeEqual`) para **Antigravity, Claude Code, Cursor e Codex**, tour guiado de 4 etapas (*"Me mostra como"*), updater com verificação **SHA-256** e **18 testes automatizados no Vitest**.
 
-### 🗺️ Roadmap Futuro — Aura 2.0 (`v1.2` → `v2.0 "Full Jarvis"`)
-- **Fase 7 (`v1.2`) — Visual Vivo 2.0, Spotify Imersivo, Som Tátil & OSD:** saudação contextual ao iniciar, `Aura Core` seguindo o mouse a 60 FPS nos 3 estilos, som tátil WebAudio (*"puf/pop"*), Spotify com cor profunda e **letra sincronizada ao vivo na ilha fechada**, karaokê lado a lado, slider `Fechar sozinho` (`1s–10s`, padrão `2s`), troca de abas no scroll, modo tracinho em tela maximizada e pílulas OSD (Volume, Brilho `Ctrl+Alt+↑/↓`, Caps/Num Lock, Bateria, Wi-Fi e Miniatura de Print).
+### 🗺️ Roadmap Aura 2.0 (`v1.2.0` → `v2.0 "Full Jarvis"`)
+- **✅ Fase 7 (`v1.2.0` — Concluída) — Visual Vivo 2.0, Spotify Imersivo, Som Tátil & OSD:** saudação contextual ao iniciar, `Aura Core` seguindo o mouse a 60 FPS nos 3 estilos, som tátil WebAudio (*"puf/pop"*), Spotify com cor profunda e **letra sincronizada ao vivo na ilha fechada**, karaokê lado a lado, slider `Fechar sozinho` (`1s–10s`, padrão `2s`), troca de abas no scroll, `Ctrl+clique`, `Ctrl+P`, modo tracinho em tela maximizada, reordenação de páginas e pílulas OSD (Volume, Brilho `Ctrl+Alt+↑/↓`, Caps/Num Lock, Bateria, Wi-Fi e Miniatura de Print) + **22 testes Vitest**.
 - **Fase 8 (`v1.4` — Destaque Antecipado) — "Aura Jarvis Pilot" (Controle Semi-Autônomo do PC):** catálogo vivo de 100% dos apps instalados no Windows (Menu Iniciar, Registro e UWP/Store), motor duplo (**`System.Windows.Automation`** + **Gemini 4 Vision Computer-Use** via Win32 `SendInput`), HUD passo a passo na Ilha, confirmação em **1 clique** apenas para ações sensíveis (mensagens, exclusões), bloqueio automático de bancos/senhas e Kill-Switch instantâneo na tecla **`Esc`**.
 - **Fase 9 (`v1.6`) — Hub Multi-IA, Hooks de Coding Agents & WhatsApp Desktop Oficial:** cofre DPAPI expandido (Gemini 4, Claude, OpenAI, OpenRouter, Ollama `:11434` e LM Studio `:1234`), instalador 1-clique de hooks com **Permitir / Negar na Ilha** (**Antigravity, Claude Code, Cursor, Codex e Gemini CLI**), mini-abas **GitHub / Vercel** e integração segura com o **WhatsApp Desktop oficial instalado** via **WinRT `UserNotificationListener` (Resposta Rápida Nativa) + UI Automation da Fase 8** — sem gateways não-oficiais de QR Code e **zero risco de banimento**.
 - **Fase 10 (`v1.8`) — Estante 3-em-1, Google Agenda (`.ics`) & Gravador de Atalhos:** drag-in & drag-out nativo (`webContents.startDrag`), últimos 12 textos copiados em RAM (ignorando senhas), radar local dos últimos 12 `Screenshots`, contagem regressiva de reuniões 10 min antes na ilha fechada (`.ics` no DPAPI), timer rápido, `°C/°F` e gravador visual de atalhos.
@@ -34,9 +34,9 @@ Este repositório é o **showcase público de arquitetura, segurança e produto*
 
 </details>
 
-# ✦ Aura `v1.0.0` — Windows Dynamic Island & Personal Jarvis AI (Architecture & Live Showcase)
+# ✦ Aura `v1.2.0` — Windows Dynamic Island & Personal Jarvis AI (Architecture & Live Showcase)
 
-![Version](https://img.shields.io/badge/version-v1.0.0-22d3ee?style=for-the-badge&labelColor=060b18)
+![Version](https://img.shields.io/badge/version-v1.2.0-22d3ee?style=for-the-badge&labelColor=060b18)
 ![Electron + React 19](https://img.shields.io/badge/Electron%2034-React%2019%20%2B%20TS-38bdf8?style=for-the-badge&logo=electron&logoColor=white)
 ![Native Bridge](https://img.shields.io/badge/Native%20Sidecar-C%23%20WinRT%20%2B%20CoreAudio-a855f7?style=for-the-badge&logo=dotnet)
 ![Hybrid AI](https://img.shields.io/badge/Jarvis%20AI-Gemini%204%20%2B%20Ollama-4285F4?style=for-the-badge&logo=google)
@@ -152,9 +152,9 @@ flowchart TB
 
 ---
 
-## 🗺️ Upcoming Roadmap — Aura 2.0 (`v1.2` → `v2.0 "Full Jarvis"`)
+## 🗺️ Aura 2.0 Roadmap (`v1.2.0` → `v2.0 "Full Jarvis"`)
 
-- **Phase 7 (`v1.2`) — Living Visuals 2.0, Immersive Spotify, Tactile Audio & OSD:** Contextual startup greeting, 60 FPS global mouse tracking across all 3 `Aura Core` styles, organic WebAudio *"puf/pop"* foley, Spotify deep cover tinting with **live synced lyrics inside the collapsed notch** and side-by-side karaoke mode, configurable `Auto-close` slider (`1s–10s`, default `2s`), mouse-wheel tab switching, slim maximized-window bar, and system OSD pills (Volume, Brightness `Ctrl+Alt+↑/↓`, Caps/Num Lock, Battery, Wi-Fi, Screenshot thumbnail).
+- **✅ Phase 7 (`v1.2.0` — Shipped) — Living Visuals 2.0, Immersive Spotify, Tactile Audio & OSD:** Contextual startup greeting, 60 FPS global mouse tracking across all 3 `Aura Core` styles, organic WebAudio *"puf/pop"* foley, Spotify deep cover tinting with **live synced lyrics inside the collapsed notch** and side-by-side karaoke mode, configurable `Auto-close` slider (`1s–10s`, default `2s`), mouse-wheel tab switching, `Ctrl+Click` instant collapse, `Ctrl+P` pin, page reordering, slim maximized-window bar, system OSD pills (Volume, Brightness `Ctrl+Alt+↑/↓`, Caps/Num Lock, Battery, Wi-Fi, Screenshot thumbnail), and **22 Vitest unit tests**.
 - **Phase 8 (`v1.4` — Flagship, Prioritized Early) — Semi-Autonomous "Aura Jarvis Pilot":** Full Windows installed-app indexer (Start Menu, Registry & UWP/Store), dual action engine (**native `System.Windows.Automation` UI tree** + **Gemini 4 Vision Computer-Use** via Win32 `SendInput`), live step-by-step Island HUD, **1-click Island confirmation** for sensitive actions (sending messages, deleting files, unsaved closes), banking/password screen blocks, and an instant **`Esc` Kill-Switch**.
 - **Phase 9 (`v1.6`) — Multi-AI Vault, 1-Click Coding Agent Hooks & Safe Official WhatsApp Desktop:** Expanded DPAPI vault (Gemini 4, Anthropic Claude, OpenAI, OpenRouter, Ollama `:11434`, LM Studio `:1234`), 1-click hook installer with **Allow / Deny on the Island** (**Antigravity, Claude Code, Cursor, Codex & Gemini CLI**), **GitHub & Vercel** mini-tabs, and **official WhatsApp Desktop integration** via **WinRT `UserNotificationListener` (native Inline Reply) + Phase 8 UI Automation** — avoiding unofficial QR-code gateways (zero extra RAM overhead and zero Meta account-ban risk).
 - **Phase 10 (`v1.8`) — 3-in-1 Smart Shelf, Google Calendar (`.ics`) & Shortcut Recorder:** Native drag-in & drag-out (`webContents.startDrag`), RAM-only last 12 clipboard items (ignoring password vaults), live local gallery of latest 12 `Screenshots`, DPAPI-stored `.ics` calendar showing **10-min pre-meeting countdowns on the collapsed notch**, recurring daily reminders, quick Focus timer, `°C/°F`, and visual global shortcut recorder.

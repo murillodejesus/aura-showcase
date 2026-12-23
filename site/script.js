@@ -6,11 +6,11 @@ const copy = {
     navFeatures: "Features",
     navRoadmap: "Roadmap",
     companionCta: "MyPocket Case Study",
-    eyebrow: "VERSION 1.0.0 • WINDOWS 10/11 DYNAMIC ISLAND & HYBRID JARVIS AI • PRIVATE PRODUCTION REPO",
+    eyebrow: "VERSION 1.2.0 • WINDOWS 10/11 DYNAMIC ISLAND & HYBRID JARVIS AI • PRIVATE PRODUCTION REPO",
     heroTitle: "A living Dynamic Island and personal Jarvis agent engineered natively for Windows",
     heroLead:
       "Aura transforms the top bezel of Windows 10/11 into a 32-bit transparent, spring-animated Dynamic Island powered by a persistent <5ms C#/WinRT/CoreAudio native sidecar and a 3-tier hybrid AI brain (Gemini 4 Hydrogen + local Ollama fallback + <10ms offline reflex router) — controlling Spotify with adaptive album palettes, RTX GPU telemetry, multi-monitor DDC/CI brightness, natural reminders, global cursor dictation, and external coding agents.",
-    m1: "NSIS .exe Installer + SHA-256 Updater + 18 Vitest Tests",
+    m1: "Cursor-Tracking Cores + Live OSD + 22 Vitest Tests",
     m2: "Persistent C# WinRT / CoreAudio / DDC-CI / RTX GPU Sidecar",
     m3: "Gemini 4 Hydrogen + Ollama Local + DPAPI & Vision Guard",
     exploreSim: "Test Interactive Island Below",
@@ -31,10 +31,10 @@ const copy = {
     hintToggle: "Summon Aura Island",
     hintDictate: "Universal Win32 Cursor Dictation",
     hintApi: "Loopback REST + SSE Agent Hook",
-    newBadge: "PRODUCTION RELEASE • v1.0.0",
-    newTitle: "Engineered Across 5 Phases (v0.1.0 → v1.0.0)",
+    newBadge: "LATEST RELEASE • v1.2.0 (PHASE 7)",
+    newTitle: "Engineered Across 7 Phases (v0.1.0 → v1.2.0)",
     newSubtitle:
-      "From 32-bit GPU Dynamic Island geometry and a native C# WinRT sidecar to compositional Gemini 4 + Ollama Jarvis execution and SHA-256 verified Windows NSIS packaging.",
+      "Now featuring cursor-tracking Aura Cores, organic tactile WebAudio foley, live synced lyrics inside the collapsed notch, side-by-side karaoke, configurable auto-close, and native Windows OSD pills.",
     r1Title: "3 Live Aura Cores & Concave Notch",
     r1Body:
       "Switch anytime between Orbe Prisma (60 FPS Canvas plasma), Visor Jarvis (HUD rings), and Linha Neural — docked at y = 0 with surgical click-through and 0% idle GPU in fullscreen games.",
@@ -107,11 +107,11 @@ const copy = {
     navFeatures: "Recursos",
     navRoadmap: "Roadmap",
     companionCta: "Case Study MyPocket",
-    eyebrow: "VERSÃO 1.0.0 • ILHA DINÂMICA WINDOWS 10/11 & AGENTE JARVIS HÍBRIDO • REPOSITÓRIO PRIVADO",
+    eyebrow: "VERSÃO 1.2.0 • ILHA DINÂMICA WINDOWS 10/11 & AGENTE JARVIS HÍBRIDO • REPOSITÓRIO PRIVADO",
     heroTitle: "Uma Ilha Dinâmica viva e agente pessoal estilo Jarvis projetados nativamente para o Windows",
     heroLead:
       "A Aura transforma o topo do Windows 10/11 em uma Ilha Dinâmica translúcida de 32 bits com física elástica, alimentada por um sidecar nativo persistente em C#/WinRT/CoreAudio (<5 ms) e um cérebro de IA híbrido em 3 camadas (Gemini 4 Hydrogen + fallback local Ollama + roteador reflexo <10 ms) — controlando Spotify com cores adaptativas da capa, telemetria da GPU RTX, brilho DDC/CI multi-monitor, lembretes naturais, ditado universal no cursor e agentes externos.",
-    m1: "Instalador NSIS .exe + Updater SHA-256 + 18 Testes Vitest",
+    m1: "Núcleos Reativos ao Mouse + OSD ao Vivo + 22 Testes Vitest",
     m2: "Sidecar Persistente C# WinRT / CoreAudio / DDC-CI / GPU RTX",
     m3: "Gemini 4 Hydrogen + Ollama Local + Cofre DPAPI & Guarda Visual",
     exploreSim: "Testar a Ilha Interativa Abaixo",
@@ -132,10 +132,10 @@ const copy = {
     hintToggle: "Chamar a Ilha Aura",
     hintDictate: "Ditado Universal no Cursor Win32",
     hintApi: "Hook Local REST + SSE p/ Agentes",
-    newBadge: "VERSÃO DE PRODUÇÃO • v1.0.0",
-    newTitle: "Construída em 5 Fases Sólidas (v0.1.0 → v1.0.0)",
+    newBadge: "ÚLTIMA VERSÃO • v1.2.0 (FASE 7)",
+    newTitle: "Construída em 7 Fases Sólidas (v0.1.0 → v1.2.0)",
     newSubtitle:
-      "Da geometria de Ilha Dinâmica 32-bit e sidecar C# WinRT até execução encadeada estilo Jarvis (Gemini 4 + Ollama) e instalador Windows NSIS verificado com SHA-256.",
+      "Agora com núcleos seguindo o mouse a 60 FPS, som tátil WebAudio ('puf/pop'), letra sincronizada na ilha fechada, karaokê lado a lado, slider 'Fechar sozinho' e pílulas OSD nativas.",
     r1Title: "3 Núcleos Vivos & Curvas Côncavas",
     r1Body:
       "Alterne em 1 clique entre Orbe Prisma (plasma Canvas 60 FPS), Visor Jarvis (anéis HUD) e Linha Neural — colada em y = 0 com click-through cirúrgico e 0% de GPU ociosa em tela cheia.",
@@ -527,8 +527,8 @@ const timelineData = [
     },
   },
   {
-    ver: "v1.0.0 • Phase 5 (Current)",
-    state: "current",
+    ver: "v1.0.0 • Phase 5",
+    state: "done",
     en: {
       title: "Windows NSIS Installer, Tour & SHA-256 Updater",
       desc: "Packaged Aura-Setup-1.0.0-x64.exe with multi-DPI .ico, 4-step interactive onboarding tour ('Me mostra como'), --hidden autostart, 0% fullscreen idle GPU & 18 Vitest tests.",
@@ -539,27 +539,27 @@ const timelineData = [
     },
   },
   {
-    ver: "v1.2 → v2.0 • Aura 2.0",
-    state: "next",
+    ver: "v1.2.0 • Phase 7 (Current)",
+    state: "current",
     en: {
-      title: "Living Visuals, Jarvis Pilot & Full Ecosystem",
-      desc: "5 planned releases (Phases 7–11): cursor-tracking core & OSD, semi-autonomous desktop UI Automation/Vision Pilot, multi-AI & official WhatsApp Desktop, 3-in-1 shelf & Voice Pro.",
+      title: "Living Visuals 2.0, Live Notch Lyrics & System OSD",
+      desc: "Cursor-tracking cores, organic WebAudio foley, startup greeting, deep adaptive album tinting with collapsed synced lyrics, side-by-side karaoke, auto-close slider & 22 Vitest tests.",
     },
     pt: {
-      title: "Visual Vivo, Jarvis Pilot & Ecossistema Completo",
-      desc: "5 entregas planejadas (Fases 7–11): núcleo seguindo o mouse e OSD, Jarvis Pilot semi-autônomo no PC, multi-IA e WhatsApp Desktop oficial, Estante 3-em-1 e Voz Pro.",
+      title: "Visual Vivo 2.0, Letra na Ilha Fechada & OSD",
+      desc: "Núcleos seguindo o mouse, som tátil WebAudio, saudação ao abrir, cor da capa e letra ao vivo na ilha fechada, karaokê lado a lado, slider 'Fechar sozinho' e 22 testes Vitest.",
     },
   },
 ];
 
 const aura2Phases = [
   {
-    ver: "Phase 7 • v1.2",
+    ver: "Phase 7 • v1.2.0",
     featured: false,
     en: {
-      badge: "Next Up",
+      badge: "Delivered ✓",
       title: "Living Visuals 2.0, Immersive Spotify, Tactile Audio & OSD",
-      desc: "Elevates everyday visual craft and physical responsiveness across the collapsed notch and expanded Island.",
+      desc: "Shipped in v1.2.0 — elevates everyday visual craft and physical responsiveness across the collapsed notch and expanded Island.",
       bullets: [
         "Contextual startup greeting ('Good morning / afternoon / evening') plus 60 FPS global mouse cursor tracking across Orbe Prisma, Visor Jarvis & Linha Neural.",
         "Organic WebAudio 'puf/pop' foley feedback, Spotify deep cover tinting with live synced lyrics inside the collapsed notch, and side-by-side karaoke mode.",
@@ -567,9 +567,9 @@ const aura2Phases = [
       ],
     },
     pt: {
-      badge: "Próxima Entrega",
+      badge: "Concluída ✓",
       title: "Visual Vivo 2.0, Spotify Imersivo, Som Tátil & OSD",
-      desc: "Eleva o encanto visual e a resposta tátil no dia a dia, tanto na ilha pequena recolhida quanto aberta.",
+      desc: "Entregue na v1.2.0 — eleva o encanto visual e a resposta tátil no dia a dia, tanto na ilha pequena recolhida quanto aberta.",
       bullets: [
         "Saudação contextual ao iniciar ('Bom dia / Boa tarde / Boa noite') e rastreamento global do mouse a 60 FPS no Orbe Prisma, Visor Jarvis e Linha Neural.",
         "Micro-áudio tátil WebAudio ('puf/pop'), cor profunda da capa do Spotify com letra sincronizada ao vivo na ilha fechada e modo karaokê lado a lado.",
@@ -581,7 +581,7 @@ const aura2Phases = [
     ver: "Phase 8 • v1.4",
     featured: true,
     en: {
-      badge: "Flagship • Moved Earlier",
+      badge: "Next Up • Flagship 2.0",
       title: "Semi-Autonomous 'Aura Jarvis Pilot' (Desktop Computer-Use)",
       desc: "Upgrades Aura from fixed shortcuts to a genuine Windows desktop operator — safely launching any installed program, clicking controls, typing, and chaining multi-step tasks.",
       bullets: [
@@ -1225,7 +1225,7 @@ function renderIslandPanel() {
   }
 }
 
-// 60 FPS Canvas Orbe Prisma Renderer (Auto-pauses on hidden tab!)
+// 60 FPS Cursor-Tracking Canvas Orbe Prisma Renderer (Auto-pauses on hidden tab!)
 function initOrbCanvas() {
   const canvas = document.getElementById("aura-core-canvas");
   if (!canvas) return;
@@ -1233,10 +1233,26 @@ function initOrbCanvas() {
   if (!ctx) return;
   let raf = 0;
   let t = 0;
+  let targetX = 0;
+  let targetY = 0;
+  let smoothX = 0;
+  let smoothY = 0;
+
+  window.addEventListener(
+    "mousemove",
+    (e) => {
+      targetX = Math.max(-1, Math.min(1, (e.clientX / Math.max(1, window.innerWidth) - 0.5) * 2));
+      targetY = Math.max(-1, Math.min(1, (e.clientY / Math.max(1, window.innerHeight) - 0.25) * 1.4));
+    },
+    { passive: true }
+  );
 
   function draw() {
     if (document.hidden) return;
     t += simState.thinking ? 0.14 : simState.playing ? 0.065 : 0.03;
+    smoothX += (targetX - smoothX) * 0.14;
+    smoothY += (targetY - smoothY) * 0.14;
+
     const w = canvas.width;
     const h = canvas.height;
     const cx = w / 2;
@@ -1248,8 +1264,8 @@ function initOrbCanvas() {
     const r = 19 * pulse;
 
     const grad = ctx.createRadialGradient(
-      cx - Math.cos(t) * 5,
-      cy - Math.sin(t) * 5,
+      cx - Math.cos(t) * 4 + smoothX * 8,
+      cy - Math.sin(t) * 4 + smoothY * 6.5,
       2,
       cx,
       cy,
@@ -1413,8 +1429,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "Aura v1.0.0 — Ilha Dinâmica & Agente Jarvis p/ Windows | Arquitetura & Simulador"
-      : "Aura v1.0.0 — Windows Dynamic Island & Personal Jarvis AI | Architecture & Live Simulator";
+      ? "Aura v1.2.0 — Ilha Dinâmica & Agente Jarvis p/ Windows | Arquitetura & Simulador"
+      : "Aura v1.2.0 — Windows Dynamic Island & Personal Jarvis AI | Architecture & Live Simulator";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
