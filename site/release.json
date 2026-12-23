@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "sha256": "15abdc7270fbc8a3ec4ac195f32c5d64e5c65732af7f5ac207a2f97e51c6e08b",
+  "version": "1.4.1",
+  "sha256": "207624a3fc6f31223d896a0611b0a9e3854522017f29b3b8d4ec84cbb1e43258",
   "releaseUrl": "https://murillodejesus.github.io/aura-showcase/",
-  "publishedAt": "2026-12-23T11:09:35Z",
-  "releaseNotes": "Aura v1.4.0 — Auto-Updater 1-clique SHA-256, capa Spotify WebP/iTunes & letras em 4 estágios, e Fase 8 Aura Jarvis Pilot (UI Automation + Kill-Switch Esc)."
+  "publishedAt": "2026-12-23T15:02:00Z",
+  "releaseNotes": "Aura v1.4.1 — Ponte GSMTC do Spotify não-bloqueante via ThreadPool (4 cmds em 246ms vs 2,7s), fallback pelo título da janela do Spotify.exe, indicador ao vivo na aba Mídia e versão real no /api/v1/health."
 }
