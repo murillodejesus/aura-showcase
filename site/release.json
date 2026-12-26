@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "sha256": "207624a3fc6f31223d896a0611b0a9e3854522017f29b3b8d4ec84cbb1e43258",
+  "version": "1.6.0",
+  "sha256": "8c6477c1c247cc21809493f06dd1342c5fb08f34a0e5ed8bd3fe5a231f39b296",
   "releaseUrl": "https://murillodejesus.github.io/aura-showcase/",
-  "publishedAt": "2026-12-23T15:02:00Z",
-  "releaseNotes": "Aura v1.4.1 — Ponte GSMTC do Spotify não-bloqueante via ThreadPool (4 cmds em 246ms vs 2,7s), fallback pelo título da janela do Spotify.exe, indicador ao vivo na aba Mídia e versão real no /api/v1/health."
+  "publishedAt": "2026-12-26T00:07:00Z",
+  "releaseNotes": "Aura v1.6.0 — Fase 9: Cofre Multi-IA DPAPI (Gemini 4, Claude, OpenAI, OpenRouter, Ollama, LM Studio), Hooks 1-Clique de Coding Agents com Permitir/Negar na Ilha, mini-abas GitHub/Vercel e WhatsApp Desktop oficial."
 }
