@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "sha256": "ab4fa7637cb0c09d15239f60f5acd063a2acc85e857e0f7efe6055ff838ea320",
+  "version": "2.0.0",
+  "sha256": "501cbda3c618b5aa5c501099389794387fac8095c8e1bef391d3ea994c01d78f",
   "releaseUrl": "https://murillodejesus.github.io/aura-showcase/",
-  "publishedAt": "2026-12-27T14:29:00Z",
-  "releaseNotes": "Aura v1.8.0 — Fase 10: Ilha 2.5 responsiva (largura elástica por aba + Painel 3-em-1), Estante 3-em-1 (Drag-Out, Ctrl+C em RAM e Radar de Prints), Google Agenda (.ics) com contagem 10 min na ilha fechada, Tradutor rápido e Central Aura 2.0 com Gravador Visual de Atalhos."
+  "publishedAt": "2026-12-27T18:13:00Z",
+  "releaseNotes": "Aura v2.0.0 Full Jarvis — Fase 11: Voz Pro com Auto-Ducking CoreAudio, Modo Mãos-Livres, dicionário e snippets por voz, estatísticas locais, gravador/resumidor de reuniões sem bot e roteador natural Chrome/Web no Jarvis."
 }
