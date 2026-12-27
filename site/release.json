@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "sha256": "8c6477c1c247cc21809493f06dd1342c5fb08f34a0e5ed8bd3fe5a231f39b296",
+  "version": "1.8.0",
+  "sha256": "ab4fa7637cb0c09d15239f60f5acd063a2acc85e857e0f7efe6055ff838ea320",
   "releaseUrl": "https://murillodejesus.github.io/aura-showcase/",
-  "publishedAt": "2026-12-26T00:07:00Z",
-  "releaseNotes": "Aura v1.6.0 — Fase 9: Cofre Multi-IA DPAPI (Gemini 4, Claude, OpenAI, OpenRouter, Ollama, LM Studio), Hooks 1-Clique de Coding Agents com Permitir/Negar na Ilha, mini-abas GitHub/Vercel e WhatsApp Desktop oficial."
+  "publishedAt": "2026-12-27T14:29:00Z",
+  "releaseNotes": "Aura v1.8.0 — Fase 10: Ilha 2.5 responsiva (largura elástica por aba + Painel 3-em-1), Estante 3-em-1 (Drag-Out, Ctrl+C em RAM e Radar de Prints), Google Agenda (.ics) com contagem 10 min na ilha fechada, Tradutor rápido e Central Aura 2.0 com Gravador Visual de Atalhos."
 }
