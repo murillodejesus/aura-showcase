@@ -6,11 +6,11 @@ const copy = {
     navFeatures: "Features",
     navRoadmap: "Roadmap",
     companionCta: "MyPocket Case Study",
-    eyebrow: "VERSION 2.0.1 • FULL JARVIS DYNAMIC ISLAND, VOICE PRO & MULTI-AI HUB • PRIVATE PRODUCTION REPO",
+    eyebrow: "VERSION 2.1.0 • ULTRON-GRADE JARVIS PILOT, UNIFIED VOICE & MULTI-AI HUB • PRIVATE PRODUCTION REPO",
     heroTitle: "A living Dynamic Island and personal Jarvis agent engineered natively for Windows",
     heroLead:
-      "Aura transforms the top bezel of Windows 10/11 into a 32-bit transparent, spring-animated Dynamic Island powered by a persistent <5ms C#/WinRT/CoreAudio native sidecar and a 3-tier hybrid AI brain (Gemini 4 Hydrogen + local Ollama fallback + <10ms offline reflex router) — controlling Spotify with adaptive album palettes, RTX GPU telemetry, multi-monitor DDC/CI brightness, natural reminders, global cursor dictation, and external coding agents.",
-    m1: "Jarvis Pilot + 1-Click Auto-Update + 27 Vitest Tests",
+      "Aura transforms the top bezel of Windows 10/11 into a 32-bit transparent, spring-animated Dynamic Island powered by a persistent <5ms C#/WinRT/CoreAudio/UIA native sidecar and a resilient hybrid AI brain (Gemini + local Ollama Pilot DSL + <10ms offline reflex router) — controlling Chrome tabs, desktop apps, Spotify with adaptive album palettes, RTX GPU telemetry, DDC/CI brightness, unified voice dictation/commands, and external coding agents.",
+    m1: "Ultron-Grade Pilot DSL + Unified Voice + 45 Vitest Tests",
     m2: "Persistent C# WinRT / CoreAudio / DDC-CI / RTX GPU Sidecar",
     m3: "Gemini 4 Hydrogen + Ollama Local + DPAPI & Vision Guard",
     exploreSim: "Test Interactive Island Below",
@@ -29,12 +29,12 @@ const copy = {
     iTabFocus: "⏱ Focus & Water",
     iTabTasks: "✅ Tasks & Shelf",
     hintToggle: "Summon Aura Island",
-    hintDictate: "Universal Win32 Cursor Dictation",
+    hintDictate: "Jarvis Voice (Ctrl+Alt+Space) & Smart Dictation",
     hintApi: "Loopback REST + SSE Agent Hook",
-    newBadge: "LATEST RELEASE • v2.0.1 (PHASE 11 — FULL JARVIS)",
-    newTitle: "Engineered Across All 11 Phases (v0.1.0 → v2.0.1)",
+    newBadge: "LATEST RELEASE • v2.1.0 (PHASE 12 — ULTRON-GRADE JARVIS PILOT)",
+    newTitle: "Engineered Across All 12 Phases (v0.1.0 → v2.1.0)",
     newSubtitle:
-      "Now featuring the semi-autonomous Aura Jarvis Pilot (Windows UI Automation + Esc Kill-Switch), 1-click SHA-256 auto-updater, and WebP/iTunes Spotify artwork + 4-stage lyrics.",
+      "Now featuring unified voice intent routing, multi-step Pilot DSL + Open-First for local Ollama & cloud LLMs, Web-First UIA with browser tab reuse, smooth GlideCursor, dual Esc/mouse kill-switch, and 45 Vitest tests.",
     r1Title: "3 Live Aura Cores & Concave Notch",
     r1Body:
       "Switch anytime between Orbe Prisma (60 FPS Canvas plasma), Visor Jarvis (HUD rings), and Linha Neural — docked at y = 0 with surgical click-through and 0% idle GPU in fullscreen games.",
@@ -107,11 +107,11 @@ const copy = {
     navFeatures: "Recursos",
     navRoadmap: "Roadmap",
     companionCta: "Case Study MyPocket",
-    eyebrow: "VERSÃO 2.0.1 • ILHA DINÂMICA FULL JARVIS, VOZ PRO & HUB MULTI-IA • REPOSITÓRIO PRIVADO",
+    eyebrow: "VERSÃO 2.1.0 • ULTRON-GRADE JARVIS PILOT, VOZ UNIFICADA & HUB MULTI-IA • REPOSITÓRIO PRIVADO",
     heroTitle: "Uma Ilha Dinâmica viva e agente pessoal estilo Jarvis projetados nativamente para o Windows",
     heroLead:
-      "A Aura transforma o topo do Windows 10/11 em uma Ilha Dinâmica translúcida de 32 bits com física elástica, alimentada por um sidecar nativo persistente em C#/WinRT/CoreAudio (<5 ms) e um cérebro de IA híbrido em 3 camadas (Gemini 4 Hydrogen + fallback local Ollama + roteador reflexo <10 ms) — controlando Spotify com cores adaptativas da capa, telemetria da GPU RTX, brilho DDC/CI multi-monitor, lembretes naturais, ditado universal no cursor e agentes externos.",
-    m1: "Jarvis Pilot + Auto-Update 1-Clique + 27 Testes Vitest",
+      "A Aura transforma o topo do Windows 10/11 em uma Ilha Dinâmica translúcida de 32 bits com física elástica, alimentada por um sidecar nativo persistente em C#/WinRT/CoreAudio/UIA (<5 ms) e um cérebro de IA híbrido resiliente (Gemini + Pilot DSL no Ollama local + roteador reflexo <10 ms) — controlando abas do Chrome, apps desktop, Spotify com cores da capa, telemetria RTX, brilho DDC/CI, voz unificada e agentes externos.",
+    m1: "Pilot DSL Ultron-Grade + Voz Unificada + 45 Testes Vitest",
     m2: "Sidecar Persistente C# WinRT / CoreAudio / DDC-CI / GPU RTX",
     m3: "Gemini 4 Hydrogen + Ollama Local + Cofre DPAPI & Guarda Visual",
     exploreSim: "Testar a Ilha Interativa Abaixo",
@@ -130,12 +130,12 @@ const copy = {
     iTabFocus: "⏱ Foco & Água",
     iTabTasks: "✅ Tarefas & Estante",
     hintToggle: "Chamar a Ilha Aura",
-    hintDictate: "Ditado Universal no Cursor Win32",
+    hintDictate: "Jarvis Voz (Ctrl+Alt+Space) & Ditado Inteligente",
     hintApi: "Hook Local REST + SSE p/ Agentes",
-    newBadge: "ÚLTIMA VERSÃO • v2.0.1 (FASE 11 — FULL JARVIS)",
-    newTitle: "Construída em Todas as 11 Fases (v0.1.0 → v2.0.1)",
+    newBadge: "ÚLTIMA VERSÃO • v2.1.0 (FASE 12 — ULTRON-GRADE JARVIS PILOT)",
+    newTitle: "Construída em Todas as 12 Fases (v0.1.0 → v2.1.0)",
     newSubtitle:
-      "Agora com o agente semi-autônomo Aura Jarvis Pilot (UI Automation + Kill-Switch Esc), Auto-Updater 1-clique SHA-256 e capas Spotify WebP/iTunes + letras em 4 estágios.",
+      "Agora com roteamento unificado de voz, motor Pilot DSL + Open-First para Ollama local e nuvem, UIA Web-First com reuso de abas, cursor animado GlideCursor, duplo Kill-Switch (Esc ou mouse >48px) e 45 testes Vitest.",
     r1Title: "3 Núcleos Vivos & Curvas Côncavas",
     r1Body:
       "Alterne em 1 clique entre Orbe Prisma (plasma Canvas 60 FPS), Visor Jarvis (anéis HUD) e Linha Neural — colada em y = 0 com click-through cirúrgico e 0% de GPU ociosa em tela cheia.",
@@ -665,7 +665,7 @@ const aura2Phases = [
     ver: "Phase 11 • v2.0",
     featured: false,
     en: {
-      badge: "Voice Mastery",
+      badge: "Shipped ✓ • Voice Mastery",
       title: "Voice Pro, CoreAudio Auto-Ducking, Snippets & Local Meetings",
       desc: "Completes the Jarvis voice experience with automatic audio ducking, spoken text expansion, and bot-free meeting notes.",
       bullets: [
@@ -675,13 +675,37 @@ const aura2Phases = [
       ],
     },
     pt: {
-      badge: "Voz Completa",
+      badge: "Concluída ✓ • Voz Completa",
       title: "Voz Pro, Auto-Ducking CoreAudio, Snippets & Reuniões Locais",
       desc: "Coroa a experiência de voz estilo Jarvis com redução automática de áudio, atalhos falados e notas de reunião sem bot na call.",
       bullets: [
         "Auto-Ducking CoreAudio silenciando/baixando o som do PC enquanto você fala (e restaurando ao soltar), modo Mãos-Livres por duplo toque e seletor de microfone.",
         "Dicionário técnico, substituições fonéticas (ex.: 'cloud code' → 'Claude Code') e snippets por voz ('meu e-mail' digita o texto inteiro no cursor).",
         "Estatísticas locais (palavras, tempo ganho, WPM e apps mais usados) e gravador/resumidor local de chamadas (microfone + WASAPI Loopback) com checklist de tarefas.",
+      ],
+    },
+  },
+  {
+    ver: "Phase 12 • v2.1",
+    featured: true,
+    en: {
+      badge: "Shipped ✓ • Ultron-Grade",
+      title: "Ultron-Grade Jarvis Pilot DSL, Unified Voice & Live AI Diagnostics",
+      desc: "Shipped in v2.1.0 — brings 1-line Pilot DSL automation for local Ollama & cloud LLMs, Web-First UIA with browser tab reuse, unified voice routing, and 45 Vitest tests.",
+      bullets: [
+        "Unified Voice Intent Router executes 'Aura...' / 'Jarvis...' commands spoken via Ctrl+Shift+Space plus dedicated Ctrl+Alt+Space Jarvis Voice global shortcut.",
+        "Multi-step 1-line Pilot DSL + Open-First pre-executor drives local Ollama (qwen2.5:3b) and Gemini/Claude/OpenAI reliably with AttachThreadInput focus, Web-First CacheRequest UIA, tab reuse, and IsPassword blocking.",
+        "Smooth arc GlideCursor, dual hardware kill-switch (Esc or >48px mouse nudge), Luhn/JWT/OTP redactScreenText() sanitizer, and 1-click Live AI Diagnostics in Central Aura.",
+      ],
+    },
+    pt: {
+      badge: "Concluída ✓ • Ultron-Grade",
+      title: "Jarvis Pilot DSL Ultron-Grade, Voz Unificada & Diagnóstico IA ao Vivo",
+      desc: "Entregue na v2.1.0 — traz automação Pilot DSL para Ollama local e nuvem, UIA Web-First com reuso de abas, voz unificada e 45 testes Vitest.",
+      bullets: [
+        "Roteador Unificado de Voz executa comandos 'Aura...' / 'Jarvis...' falados no Ctrl+Shift+Space + novo atalho global dedicado Ctrl+Alt+Space para o Jarvis Voz.",
+        "Motor Pilot DSL linha-a-linha + Open-First permite que o Ollama local (qwen2.5:3b) e Gemini/Claude/OpenAI controlem a tela com foco AttachThreadInput, UIA Web-First, reuso de abas e bloqueio IsPassword.",
+        "Cursor animado GlideCursor, duplo Kill-Switch físico (Esc ou mexer o mouse >48px), filtro anti-vazamento redactScreenText() (cartões Luhn, JWTs, OTPs) e Diagnóstico ao Vivo em 1 clique.",
       ],
     },
   },
@@ -1441,8 +1465,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "Aura v2.0.1 — Ilha Dinâmica Full Jarvis, Voz Pro & Hub Multi-IA | Arquitetura & Simulador"
-      : "Aura v2.0.1 — Full Jarvis Dynamic Island, Voice Pro & Multi-AI Hub | Architecture & Live Simulator";
+      ? "Aura v2.1.0 — Ilha Dinâmica Ultron-Grade Jarvis, Voz Unificada & Hub Multi-IA | Arquitetura & Simulador"
+      : "Aura v2.1.0 — Ultron-Grade Jarvis Dynamic Island, Unified Voice & Multi-AI Hub | Architecture & Live Simulator";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
