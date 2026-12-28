@@ -6,7 +6,7 @@ const copy = {
     navFeatures: "Features",
     navRoadmap: "Roadmap",
     companionCta: "MyPocket Case Study",
-    eyebrow: "VERSION 2.1.0 • ULTRON-GRADE JARVIS PILOT, UNIFIED VOICE & MULTI-AI HUB • PRIVATE PRODUCTION REPO",
+    eyebrow: "VERSION 2.1.1 • ULTRON-GRADE JARVIS PILOT, UNIFIED VOICE & MULTI-AI HUB • PRIVATE PRODUCTION REPO",
     heroTitle: "A living Dynamic Island and personal Jarvis agent engineered natively for Windows",
     heroLead:
       "Aura transforms the top bezel of Windows 10/11 into a 32-bit transparent, spring-animated Dynamic Island powered by a persistent <5ms C#/WinRT/CoreAudio/UIA native sidecar and a resilient hybrid AI brain (Gemini + local Ollama Pilot DSL + <10ms offline reflex router) — controlling Chrome tabs, desktop apps, Spotify with adaptive album palettes, RTX GPU telemetry, DDC/CI brightness, unified voice dictation/commands, and external coding agents.",
@@ -31,8 +31,8 @@ const copy = {
     hintToggle: "Summon Aura Island",
     hintDictate: "Jarvis Voice (Ctrl+Alt+Space) & Smart Dictation",
     hintApi: "Loopback REST + SSE Agent Hook",
-    newBadge: "LATEST RELEASE • v2.1.0 (PHASE 12 — ULTRON-GRADE JARVIS PILOT)",
-    newTitle: "Engineered Across All 12 Phases (v0.1.0 → v2.1.0)",
+    newBadge: "LATEST RELEASE • v2.1.1 (PHASE 12 — ULTRON-GRADE JARVIS PILOT)",
+    newTitle: "Engineered Across All 12 Phases (v0.1.0 → v2.1.1)",
     newSubtitle:
       "Now featuring unified voice intent routing, multi-step Pilot DSL + Open-First for local Ollama & cloud LLMs, Web-First UIA with browser tab reuse, smooth GlideCursor, dual Esc/mouse kill-switch, and 45 Vitest tests.",
     r1Title: "3 Live Aura Cores & Concave Notch",
@@ -107,7 +107,7 @@ const copy = {
     navFeatures: "Recursos",
     navRoadmap: "Roadmap",
     companionCta: "Case Study MyPocket",
-    eyebrow: "VERSÃO 2.1.0 • ULTRON-GRADE JARVIS PILOT, VOZ UNIFICADA & HUB MULTI-IA • REPOSITÓRIO PRIVADO",
+    eyebrow: "VERSÃO 2.1.1 • ULTRON-GRADE JARVIS PILOT, VOZ UNIFICADA & HUB MULTI-IA • REPOSITÓRIO PRIVADO",
     heroTitle: "Uma Ilha Dinâmica viva e agente pessoal estilo Jarvis projetados nativamente para o Windows",
     heroLead:
       "A Aura transforma o topo do Windows 10/11 em uma Ilha Dinâmica translúcida de 32 bits com física elástica, alimentada por um sidecar nativo persistente em C#/WinRT/CoreAudio/UIA (<5 ms) e um cérebro de IA híbrido resiliente (Gemini + Pilot DSL no Ollama local + roteador reflexo <10 ms) — controlando abas do Chrome, apps desktop, Spotify com cores da capa, telemetria RTX, brilho DDC/CI, voz unificada e agentes externos.",
@@ -132,8 +132,8 @@ const copy = {
     hintToggle: "Chamar a Ilha Aura",
     hintDictate: "Jarvis Voz (Ctrl+Alt+Space) & Ditado Inteligente",
     hintApi: "Hook Local REST + SSE p/ Agentes",
-    newBadge: "ÚLTIMA VERSÃO • v2.1.0 (FASE 12 — ULTRON-GRADE JARVIS PILOT)",
-    newTitle: "Construída em Todas as 12 Fases (v0.1.0 → v2.1.0)",
+    newBadge: "ÚLTIMA VERSÃO • v2.1.1 (FASE 12 — ULTRON-GRADE JARVIS PILOT)",
+    newTitle: "Construída em Todas as 12 Fases (v0.1.0 → v2.1.1)",
     newSubtitle:
       "Agora com roteamento unificado de voz, motor Pilot DSL + Open-First para Ollama local e nuvem, UIA Web-First com reuso de abas, cursor animado GlideCursor, duplo Kill-Switch (Esc ou mouse >48px) e 45 testes Vitest.",
     r1Title: "3 Núcleos Vivos & Curvas Côncavas",
@@ -1465,8 +1465,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "Aura v2.1.0 — Ilha Dinâmica Ultron-Grade Jarvis, Voz Unificada & Hub Multi-IA | Arquitetura & Simulador"
-      : "Aura v2.1.0 — Ultron-Grade Jarvis Dynamic Island, Unified Voice & Multi-AI Hub | Architecture & Live Simulator";
+      ? "Aura v2.1.1 — Ilha Dinâmica Ultron-Grade Jarvis, Voz Unificada & Hub Multi-IA | Arquitetura & Simulador"
+      : "Aura v2.1.1 — Ultron-Grade Jarvis Dynamic Island, Unified Voice & Multi-AI Hub | Architecture & Live Simulator";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
