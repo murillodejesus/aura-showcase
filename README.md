@@ -3,7 +3,7 @@
 
 <br />
 
-## ✦ Aura `v2.0.0` — Ilha Dinâmica & Agente Pessoal "Full Jarvis" para Windows (Case Study & Arquitetura)
+## ✦ Aura `v2.0.1` — Ilha Dinâmica & Agente Pessoal "Full Jarvis" para Windows (Case Study & Arquitetura)
 
 Este repositório é o **showcase público de arquitetura, segurança e produto** da **Aura (`v1.0.0`)** — uma **Ilha Dinâmica nativa para Windows 10/11 e Agente Pessoal Inteligente estilo Jarvis**, construída em **Electron 34 (Chromium GPU 32-bit), React 19, TypeScript, Tailwind CSS v4, Framer Motion, Sidecar Nativo Persistente em C# (.NET / WinRT / CoreAudio / Win32), Gemini 4 Hydrogen (`@google/genai`) + Ollama Local, Windows DPAPI, Vitest e NSIS**.
 
@@ -34,9 +34,9 @@ Este repositório é o **showcase público de arquitetura, segurança e produto*
 
 </details>
 
-# ✦ Aura `v2.0.0` — Windows Dynamic Island & Full Jarvis AI (Architecture & Live Showcase)
+# ✦ Aura `v2.0.1` — Windows Dynamic Island & Full Jarvis AI (Architecture & Live Showcase)
 
-![Version](https://img.shields.io/badge/version-v2.0.0-22d3ee?style=for-the-badge&labelColor=060b18)
+![Version](https://img.shields.io/badge/version-v2.0.1-22d3ee?style=for-the-badge&labelColor=060b18)
 ![Electron + React 19](https://img.shields.io/badge/Electron%2034-React%2019%20%2B%20TS-38bdf8?style=for-the-badge&logo=electron&logoColor=white)
 ![Native Bridge](https://img.shields.io/badge/Native%20Sidecar-C%23%20WinRT%20%2B%20CoreAudio-a855f7?style=for-the-badge&logo=dotnet)
 ![Hybrid AI](https://img.shields.io/badge/Jarvis%20AI-Gemini%204%20%2B%20Ollama-4285F4?style=for-the-badge&logo=google)

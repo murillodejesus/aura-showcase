@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
-  "sha256": "501cbda3c618b5aa5c501099389794387fac8095c8e1bef391d3ea994c01d78f",
+  "version": "2.0.1",
+  "sha256": "d034e2f462f776c383af73d1d8c6649d452339551f7cf5f5543942b33a96d78e",
   "releaseUrl": "https://murillodejesus.github.io/aura-showcase/",
-  "publishedAt": "2026-12-27T18:13:00Z",
-  "releaseNotes": "Aura v2.0.0 Full Jarvis — Fase 11: Voz Pro com Auto-Ducking CoreAudio, Modo Mãos-Livres, dicionário e snippets por voz, estatísticas locais, gravador/resumidor de reuniões sem bot e roteador natural Chrome/Web no Jarvis."
+  "publishedAt": "2026-12-28T17:34:00Z",
+  "releaseNotes": "Aura v2.0.1 — Correção do fluxo voz -> ação do Jarvis (transcrição antes do roteador rápido + remoção de pontuação e expressões naturais) e filtro de avisos genéricos do WhatsApp."
 }

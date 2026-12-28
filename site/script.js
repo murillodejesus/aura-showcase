@@ -6,7 +6,7 @@ const copy = {
     navFeatures: "Features",
     navRoadmap: "Roadmap",
     companionCta: "MyPocket Case Study",
-    eyebrow: "VERSION 2.0.0 • FULL JARVIS DYNAMIC ISLAND, VOICE PRO & MULTI-AI HUB • PRIVATE PRODUCTION REPO",
+    eyebrow: "VERSION 2.0.1 • FULL JARVIS DYNAMIC ISLAND, VOICE PRO & MULTI-AI HUB • PRIVATE PRODUCTION REPO",
     heroTitle: "A living Dynamic Island and personal Jarvis agent engineered natively for Windows",
     heroLead:
       "Aura transforms the top bezel of Windows 10/11 into a 32-bit transparent, spring-animated Dynamic Island powered by a persistent <5ms C#/WinRT/CoreAudio native sidecar and a 3-tier hybrid AI brain (Gemini 4 Hydrogen + local Ollama fallback + <10ms offline reflex router) — controlling Spotify with adaptive album palettes, RTX GPU telemetry, multi-monitor DDC/CI brightness, natural reminders, global cursor dictation, and external coding agents.",
@@ -31,8 +31,8 @@ const copy = {
     hintToggle: "Summon Aura Island",
     hintDictate: "Universal Win32 Cursor Dictation",
     hintApi: "Loopback REST + SSE Agent Hook",
-    newBadge: "LATEST RELEASE • v2.0.0 (PHASE 11 — FULL JARVIS)",
-    newTitle: "Engineered Across All 11 Phases (v0.1.0 → v2.0.0)",
+    newBadge: "LATEST RELEASE • v2.0.1 (PHASE 11 — FULL JARVIS)",
+    newTitle: "Engineered Across All 11 Phases (v0.1.0 → v2.0.1)",
     newSubtitle:
       "Now featuring the semi-autonomous Aura Jarvis Pilot (Windows UI Automation + Esc Kill-Switch), 1-click SHA-256 auto-updater, and WebP/iTunes Spotify artwork + 4-stage lyrics.",
     r1Title: "3 Live Aura Cores & Concave Notch",
@@ -107,7 +107,7 @@ const copy = {
     navFeatures: "Recursos",
     navRoadmap: "Roadmap",
     companionCta: "Case Study MyPocket",
-    eyebrow: "VERSÃO 2.0.0 • ILHA DINÂMICA FULL JARVIS, VOZ PRO & HUB MULTI-IA • REPOSITÓRIO PRIVADO",
+    eyebrow: "VERSÃO 2.0.1 • ILHA DINÂMICA FULL JARVIS, VOZ PRO & HUB MULTI-IA • REPOSITÓRIO PRIVADO",
     heroTitle: "Uma Ilha Dinâmica viva e agente pessoal estilo Jarvis projetados nativamente para o Windows",
     heroLead:
       "A Aura transforma o topo do Windows 10/11 em uma Ilha Dinâmica translúcida de 32 bits com física elástica, alimentada por um sidecar nativo persistente em C#/WinRT/CoreAudio (<5 ms) e um cérebro de IA híbrido em 3 camadas (Gemini 4 Hydrogen + fallback local Ollama + roteador reflexo <10 ms) — controlando Spotify com cores adaptativas da capa, telemetria da GPU RTX, brilho DDC/CI multi-monitor, lembretes naturais, ditado universal no cursor e agentes externos.",
@@ -132,8 +132,8 @@ const copy = {
     hintToggle: "Chamar a Ilha Aura",
     hintDictate: "Ditado Universal no Cursor Win32",
     hintApi: "Hook Local REST + SSE p/ Agentes",
-    newBadge: "ÚLTIMA VERSÃO • v2.0.0 (FASE 11 — FULL JARVIS)",
-    newTitle: "Construída em Todas as 11 Fases (v0.1.0 → v2.0.0)",
+    newBadge: "ÚLTIMA VERSÃO • v2.0.1 (FASE 11 — FULL JARVIS)",
+    newTitle: "Construída em Todas as 11 Fases (v0.1.0 → v2.0.1)",
     newSubtitle:
       "Agora com o agente semi-autônomo Aura Jarvis Pilot (UI Automation + Kill-Switch Esc), Auto-Updater 1-clique SHA-256 e capas Spotify WebP/iTunes + letras em 4 estágios.",
     r1Title: "3 Núcleos Vivos & Curvas Côncavas",
@@ -551,7 +551,7 @@ const timelineData = [
     },
   },
   {
-    ver: "v2.0.0 • Phase 11 (Full Jarvis)",
+    ver: "v2.0.1 • Phase 11 (Full Jarvis)",
     state: "current",
     en: {
       title: "Jarvis Pilot (UI Automation), Auto-Updater & Music Enricher",
@@ -1441,8 +1441,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "Aura v2.0.0 — Ilha Dinâmica Full Jarvis, Voz Pro & Hub Multi-IA | Arquitetura & Simulador"
-      : "Aura v2.0.0 — Full Jarvis Dynamic Island, Voice Pro & Multi-AI Hub | Architecture & Live Simulator";
+      ? "Aura v2.0.1 — Ilha Dinâmica Full Jarvis, Voz Pro & Hub Multi-IA | Arquitetura & Simulador"
+      : "Aura v2.0.1 — Full Jarvis Dynamic Island, Voice Pro & Multi-AI Hub | Architecture & Live Simulator";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
