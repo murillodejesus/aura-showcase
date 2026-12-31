@@ -3,7 +3,7 @@
 
 <br />
 
-## ✦ Aura `v2.4.0` — Ilha Dinâmica & Agente Pessoal "Ultron-Grade Jarvis" para Windows (Case Study & Arquitetura)
+## ✦ Aura `v3.0.0` — Ilha Dinâmica & Agente Pessoal Conversacional "Live Jarvis" para Windows (Case Study & Arquitetura)
 
 Este repositório é o **showcase público de arquitetura, segurança e produto** da **Aura (`v1.0.0`)** — uma **Ilha Dinâmica nativa para Windows 10/11 e Agente Pessoal Inteligente estilo Jarvis**, construída em **Electron 34 (Chromium GPU 32-bit), React 19, TypeScript, Tailwind CSS v4, Framer Motion, Sidecar Nativo Persistente em C# (.NET / WinRT / CoreAudio / Win32), Gemini 4 Hydrogen (`@google/genai`) + Ollama Local, Windows DPAPI, Vitest e NSIS**.
 
@@ -33,14 +33,15 @@ Este repositório é o **showcase público de arquitetura, segurança e produto*
 - **✅ Fase 13 (`v2.2.0` — Concluída) — Voz Neural Ultra-Natural PT-BR (`Edge TTS` + Trim + Cache `0 ms` + Timbres WebAudio) & Mira Visual Flutuante do Cursor Pilot:** motor neural gratuito `msedge-tts` com vozes brasileiras naturais (`Thalita Multilingual`, `Antônio Jarvis`, `Francisca`), corte automático de silêncio (`trim`), cache LRU `0 ms` para frases curtas, timbres WebAudio (`Natural Limpa`, `Jarvis Sutil`, `Ultron Metálico`) com prévia ao vivo na Central Aura, janela transparente click-through (`PilotCursorOverlayView`) com colchetes neon no elemento alvo, onda de clique e chip de progresso (oculta em `0%` GPU em repouso) e **48 testes Vitest**.
 - **✅ Fase 14 (`v2.3.0` — Concluída) — WinRT OCR 100% Offline, Rotinas 1-Comando & Permissões Aprendidas (`Sempre Permitir`):** motor OCR nativo do Windows (`Windows.Media.Ocr.OcrEngine`) integrado direto no sidecar C# com fallback automático no Jarvis Pilot para clicar em textos de PDFs/Canvas/jogos (0 bytes enviados à nuvem + guarda contra `senha`/`pin`/`cvv`), **Rotinas & Macros Multi-Apps** (*Modo Trabalho*, *Modo Estudo*, *Modo Jogo* editáveis por voz ou 1 clique na Ilha), regras **Sempre Permitir** revogáveis para Jarvis Pilot e Coding Agents e **52 testes Vitest**.
 - **✅ Fase 15 (`v2.4.0` — Concluída) — App Tracker Privado, Morning Briefing Falado & Contexto Automático da Janela Ativa:** rastreador local de tempo por aplicativo com detecção Win32 de ociosidade (`GetLastInputInfo`, pausa após 2 min e **nunca salva títulos de janela**), **Morning Briefing Falado** em 1 clique ou voz (*"Aura, resumo do dia"*) narrado com voz neural PT-BR, **Contexto Automático da Janela Ativa** (*"explica esse erro"*, *"resuma esta tela"* com guarda bancária automática) e **56 testes Vitest**.
+- **✅ Fase 16 (`v3.0.0` — Concluída — "Live Jarvis") — Conversa Viva Full-Duplex (`gemini-live-1` WebRTC), Protocolos Conversacionais & Startup Zero-Mouse:** modo **🎙 Live** contínuo via **Gemini Live API (`v1beta` WebRTC)** com **tokens efêmeros emitidos no processo principal DPAPI** (chave nunca exposta ao renderer), cancelamento de eco, interrupção natural (*barge-in*) + palavras de parada (*"para"*, *"cancela"*, *"silêncio"*), filtro automático de microfones virtuais, acionamento de ferramentas do Windows ao vivo sem travar a voz, **Protocolos Conversacionais em 2 estágios** (*Protocolo Manhã*, *Estudo*, *Trabalho*, *Jogo* — configuráveis direto na Ilha com clima, agenda, tarefas e abertura automática de Voz Viva), **Protocolo ao Ligar o PC**, auto-start silencioso do Ollama e **59 testes Vitest**.
 
 ---
 
 </details>
 
-# ✦ Aura `v2.4.0` — Windows Dynamic Island & Ultron-Grade Jarvis AI (Architecture & Live Showcase)
+# ✦ Aura `v3.0.0` — Windows Dynamic Island & Live Conversational Jarvis AI (Architecture & Live Showcase)
 
-![Version](https://img.shields.io/badge/version-v2.4.0-22d3ee?style=for-the-badge&labelColor=060b18)
+![Version](https://img.shields.io/badge/version-v3.0.0-22d3ee?style=for-the-badge&labelColor=060b18)
 ![Electron + React 19](https://img.shields.io/badge/Electron%2034-React%2019%20%2B%20TS-38bdf8?style=for-the-badge&logo=electron&logoColor=white)
 ![Native Bridge](https://img.shields.io/badge/Native%20Sidecar-C%23%20WinRT%20%2B%20CoreAudio-a855f7?style=for-the-badge&logo=dotnet)
 ![Hybrid AI](https://img.shields.io/badge/Jarvis%20AI-Gemini%204%20%2B%20Ollama-4285F4?style=for-the-badge&logo=google)
@@ -167,6 +168,7 @@ flowchart TB
 - **✅ Phase 13 (`v2.2.0` — Shipped) — Ultra-Natural PT-BR Neural Voice (`Edge TTS` + Silence Trim + `0ms` LRU Cache + WebAudio FX) & Floating Pilot Target Overlay:** Free `msedge-tts` neural voice studio (`Thalita Multilingual`, `Antonio Jarvis`, `Francisca`), automatic WebAudio silence trimming, `0ms` LRU cache for frequent short replies, selectable acoustic timbres (`Natural`, `Jarvis`, `Ultron`), live voice preview in Central Aura, click-through transparent `PilotCursorOverlayView` drawing neon target-lock brackets, click ripples, and floating step chips (hidden at `0%` idle GPU), and **48 Vitest unit tests**.
 - **✅ Phase 14 (`v2.3.0` — Shipped) — 100% Offline WinRT OCR, 1-Command Multi-App Routines & Learned Permissions (`Always Allow`):** Native Windows `Windows.Media.Ocr.OcrEngine` compiled into the C# sidecar as an automatic Jarvis Pilot fallback for clicking text inside PDFs/Canvas/games (zero cloud data + password/PIN/CVV secret guard), customizable **1-Command Routines** (*Work Mode*, *Study Mode*, *Game Mode* via voice or 1-click Island pills), revocable **Always Allow** rules for Jarvis Pilot & Coding Agents, and **52 Vitest unit tests**.
 - **✅ Phase 15 (`v2.4.0` — Shipped) — Private App Tracker, Spoken Morning Briefing & Smart Auto-Screen Context:** Local-only foreground app time tracker with Win32 `GetLastInputInfo` idle pausing (`≥2 min`, **never stores window titles**), 1-click or voice **Spoken Morning Briefing** (*"Aura, resumo do dia"*) narrated via Edge Neural PT-BR TTS, **Smart Auto-Screen Context** (*"explica esse erro"*, *"resuma esta tela"* with automatic banking/password guard), and **56 Vitest unit tests**.
+- **✅ Phase 16 (`v3.0.0` — Shipped — "Live Jarvis") — Full-Duplex Live Voice (`gemini-live-1` WebRTC), Conversational Protocols & Zero-Mouse Startup:** Continuous **🎙 Live** voice mode powered by **Gemini Live API (`v1beta` WebRTC)** with **ephemeral tokens minted inside the DPAPI Main Process** (API key never exposed to renderer), hardware echo cancellation, natural barge-in + instant stop words, virtual microphone filter, real-time Windows tool calling over WebRTC DataChannel, **2-Stage Conversational Protocols** (*Morning*, *Study*, *Work*, *Game* — editable inline on the Island with live weather, calendar, tasks & auto Live Voice), optional **Zero-Mouse Startup Protocol**, silent local Ollama auto-start, and **59 Vitest unit tests**.
 
 ---
 
