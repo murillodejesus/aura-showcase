@@ -6,7 +6,7 @@ const copy = {
     navFeatures: "Features",
     navRoadmap: "Roadmap",
     companionCta: "MyPocket Case Study",
-    eyebrow: "VERSION 3.1.0 • ANTIGRAVITY LOCAL (FILES, TERMINAL, MCP) & LIVE VOICE WEBRTC • PRIVATE REPO",
+    eyebrow: "VERSION 3.2.0 • LIVE SCREEN VISION, PASSWORD MASKING, GLOW BORDER & AURA MCP SERVER • PRIVATE REPO",
     heroTitle: "A living Dynamic Island and personal Jarvis agent engineered natively for Windows",
     heroLead:
       "Aura transforms the top bezel of Windows 10/11 into a 32-bit transparent, spring-animated Dynamic Island powered by a persistent <5ms C#/WinRT/CoreAudio/UIA native sidecar and a resilient hybrid AI brain (Gemini + local Ollama Pilot DSL + <10ms offline reflex router) — controlling Chrome tabs, desktop apps, Spotify with adaptive album palettes, RTX GPU telemetry, DDC/CI brightness, unified voice dictation/commands, and external coding agents.",
@@ -31,8 +31,8 @@ const copy = {
     hintToggle: "Summon Aura Island",
     hintDictate: "Jarvis Voice (Ctrl+Alt+Space) & Smart Dictation",
     hintApi: "Loopback REST + SSE Agent Hook",
-    newBadge: "LATEST RELEASE • v3.1.0 (PHASE 17 — ANTIGRAVITY LOCAL)",
-    newTitle: "Engineered Across All 17 Phases (v0.1.0 → v3.1.0)",
+    newBadge: "LATEST RELEASE • v3.2.0 (PHASE 18 — FREEFALL EDITION)",
+    newTitle: "Engineered Across All 18 Phases (v0.1.0 → v3.2.0)",
     newSubtitle:
       "Now featuring full-duplex Gemini Live 1 WebRTC voice with DPAPI ephemeral tokens, real-time hands-free Windows tool calling, inline-editable Conversational Protocols, zero-mouse Startup Protocol, and 59 Vitest tests.",
     r1Title: "3 Live Aura Cores & Concave Notch",
@@ -107,7 +107,7 @@ const copy = {
     navFeatures: "Recursos",
     navRoadmap: "Roadmap",
     companionCta: "Case Study MyPocket",
-    eyebrow: "VERSÃO 3.1.0 • ANTIGRAVITY LOCAL (ARQUIVOS, TERMINAL, MCP) & CONVERSA VIVA WEBRTC",
+    eyebrow: "VERSÃO 3.2.0 • VISÃO DE TELA AO VIVO, MASCARAÇÃO DE SENHAS, BORDA LUMINOSA & SERVIDOR MCP",
     heroTitle: "Uma Ilha Dinâmica viva e agente pessoal estilo Jarvis projetados nativamente para o Windows",
     heroLead:
       "A Aura transforma o topo do Windows 10/11 em uma Ilha Dinâmica translúcida de 32 bits com física elástica, alimentada por um sidecar nativo persistente em C#/WinRT/CoreAudio/UIA (<5 ms) e um cérebro de IA híbrido resiliente (Gemini + Pilot DSL no Ollama local + roteador reflexo <10 ms) — controlando abas do Chrome, apps desktop, Spotify com cores da capa, telemetria RTX, brilho DDC/CI, voz unificada e agentes externos.",
@@ -132,8 +132,8 @@ const copy = {
     hintToggle: "Chamar a Ilha Aura",
     hintDictate: "Jarvis Voz (Ctrl+Alt+Space) & Ditado Inteligente",
     hintApi: "Hook Local REST + SSE p/ Agentes",
-    newBadge: "ÚLTIMA VERSÃO • v3.1.0 (FASE 17 — ANTIGRAVITY LOCAL)",
-    newTitle: "Construída em Todas as 17 Fases (v0.1.0 → v3.1.0)",
+    newBadge: "ÚLTIMA VERSÃO • v3.2.0 (FASE 18 — FREEFALL EDITION)",
+    newTitle: "Construída em Todas as 18 Fases (v0.1.0 → v3.2.0)",
     newSubtitle:
       "Agora com Conversa Viva full-duplex via Gemini Live 1 WebRTC (tokens efêmeros DPAPI), execução de ferramentas ao vivo, Protocolos Conversacionais editáveis na Ilha, Startup Zero-Mouse e 59 testes Vitest.",
     r1Title: "3 Núcleos Vivos & Curvas Côncavas",
@@ -1465,8 +1465,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "Aura v3.1.0 — Ilha Dinâmica & Antigravity Local (Arquivos, Terminal, MCP & Voz Viva) | Showcase"
-      : "Aura v3.1.0 — Dynamic Island & Antigravity Local (Files, Terminal, MCP & Live Voice) | Showcase";
+      ? "Aura v3.2.0 — Ilha Dinâmica, Visão de Tela ao Vivo & Servidor MCP | Showcase"
+      : "Aura v3.2.0 — Dynamic Island, Live Screen Vision & Aura MCP Server | Showcase";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
