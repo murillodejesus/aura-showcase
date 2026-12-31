@@ -6,11 +6,11 @@ const copy = {
     navFeatures: "Features",
     navRoadmap: "Roadmap",
     companionCta: "MyPocket Case Study",
-    eyebrow: "VERSION 2.3.0 • OFFLINE WINRT OCR, 1-COMMAND ROUTINES, NEURAL VOICE & PILOT CURSOR • PRIVATE REPO",
+    eyebrow: "VERSION 2.4.0 • MORNING BRIEFING, PRIVATE APP TRACKER, WINRT OCR & NEURAL VOICE • PRIVATE REPO",
     heroTitle: "A living Dynamic Island and personal Jarvis agent engineered natively for Windows",
     heroLead:
       "Aura transforms the top bezel of Windows 10/11 into a 32-bit transparent, spring-animated Dynamic Island powered by a persistent <5ms C#/WinRT/CoreAudio/UIA native sidecar and a resilient hybrid AI brain (Gemini + local Ollama Pilot DSL + <10ms offline reflex router) — controlling Chrome tabs, desktop apps, Spotify with adaptive album palettes, RTX GPU telemetry, DDC/CI brightness, unified voice dictation/commands, and external coding agents.",
-    m1: "Offline WinRT OCR + 1-Command Routines + 52 Vitest Tests",
+    m1: "Spoken Briefing + Private App Tracker + 56 Vitest Tests",
     m2: "Persistent C# WinRT / CoreAudio / DDC-CI / RTX GPU Sidecar",
     m3: "Gemini 4 Hydrogen + Ollama Local + DPAPI & Vision Guard",
     exploreSim: "Test Interactive Island Below",
@@ -31,10 +31,10 @@ const copy = {
     hintToggle: "Summon Aura Island",
     hintDictate: "Jarvis Voice (Ctrl+Alt+Space) & Smart Dictation",
     hintApi: "Loopback REST + SSE Agent Hook",
-    newBadge: "LATEST RELEASE • v2.3.0 (PHASE 14 — OFFLINE OCR & ROUTINES)",
-    newTitle: "Engineered Across All 14 Phases (v0.1.0 → v2.3.0)",
+    newBadge: "LATEST RELEASE • v2.4.0 (PHASE 15 — BRIEFING & APP TRACKER)",
+    newTitle: "Engineered Across All 15 Phases (v0.1.0 → v2.4.0)",
     newSubtitle:
-      "Now featuring 100% offline Windows WinRT OCR fallback for PDFs/Canvas apps, customizable 1-command multi-app routines, revocable Always Allow rules, Edge Neural PT-BR voices, and 52 Vitest tests.",
+      "Now featuring private Win32 App Tracker (idle-aware, zero window titles stored), 1-click Spoken Morning Briefing with Edge Neural PT-BR TTS, Smart Auto-Screen Context, offline WinRT OCR, and 56 Vitest tests.",
     r1Title: "3 Live Aura Cores & Concave Notch",
     r1Body:
       "Switch anytime between Orbe Prisma (60 FPS Canvas plasma), Visor Jarvis (HUD rings), and Linha Neural — docked at y = 0 with surgical click-through and 0% idle GPU in fullscreen games.",
@@ -107,11 +107,11 @@ const copy = {
     navFeatures: "Recursos",
     navRoadmap: "Roadmap",
     companionCta: "Case Study MyPocket",
-    eyebrow: "VERSÃO 2.3.0 • WINRT OCR OFFLINE, ROTINAS 1-COMANDO, VOZ NEURAL & MIRA PILOT • REPO PRIVADO",
+    eyebrow: "VERSÃO 2.4.0 • MORNING BRIEFING FALADO, APP TRACKER PRIVADO, OCR OFFLINE & VOZ NEURAL",
     heroTitle: "Uma Ilha Dinâmica viva e agente pessoal estilo Jarvis projetados nativamente para o Windows",
     heroLead:
       "A Aura transforma o topo do Windows 10/11 em uma Ilha Dinâmica translúcida de 32 bits com física elástica, alimentada por um sidecar nativo persistente em C#/WinRT/CoreAudio/UIA (<5 ms) e um cérebro de IA híbrido resiliente (Gemini + Pilot DSL no Ollama local + roteador reflexo <10 ms) — controlando abas do Chrome, apps desktop, Spotify com cores da capa, telemetria RTX, brilho DDC/CI, voz unificada e agentes externos.",
-    m1: "WinRT OCR Offline + Rotinas 1-Comando + 52 Testes Vitest",
+    m1: "Briefing Falado + App Tracker Privado + 56 Testes Vitest",
     m2: "Sidecar Persistente C# WinRT / CoreAudio / DDC-CI / GPU RTX",
     m3: "Gemini 4 Hydrogen + Ollama Local + Cofre DPAPI & Guarda Visual",
     exploreSim: "Testar a Ilha Interativa Abaixo",
@@ -132,10 +132,10 @@ const copy = {
     hintToggle: "Chamar a Ilha Aura",
     hintDictate: "Jarvis Voz (Ctrl+Alt+Space) & Ditado Inteligente",
     hintApi: "Hook Local REST + SSE p/ Agentes",
-    newBadge: "ÚLTIMA VERSÃO • v2.3.0 (FASE 14 — OCR OFFLINE & ROTINAS)",
-    newTitle: "Construída em Todas as 14 Fases (v0.1.0 → v2.3.0)",
+    newBadge: "ÚLTIMA VERSÃO • v2.4.0 (FASE 15 — BRIEFING & APP TRACKER)",
+    newTitle: "Construída em Todas as 15 Fases (v0.1.0 → v2.4.0)",
     newSubtitle:
-      "Agora com WinRT OCR 100% offline para clicar em textos de PDFs/Canvas, Rotinas 1-comando personalizáveis, regras Sempre Permitir revogáveis, vozes neurais PT-BR e 52 testes Vitest.",
+      "Agora com App Tracker Privado Win32 (pausa ocioso, zero títulos salvos), Morning Briefing Falado com voz neural PT-BR, Contexto Automático de Tela, WinRT OCR offline e 56 testes Vitest.",
     r1Title: "3 Núcleos Vivos & Curvas Côncavas",
     r1Body:
       "Alterne em 1 clique entre Orbe Prisma (plasma Canvas 60 FPS), Visor Jarvis (anéis HUD) e Linha Neural — colada em y = 0 com click-through cirúrgico e 0% de GPU ociosa em tela cheia.",
@@ -1465,8 +1465,8 @@ function applyLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   document.title =
     lang === "pt"
-      ? "Aura v2.3.0 — Ilha Dinâmica com WinRT OCR Offline, Rotinas 1-Comando & Voz Neural | Showcase"
-      : "Aura v2.3.0 — Dynamic Island with Offline WinRT OCR, 1-Command Routines & Neural Voice | Showcase";
+      ? "Aura v2.4.0 — Ilha Dinâmica com Briefing Falado, App Tracker Privado & Voz Neural | Showcase"
+      : "Aura v2.4.0 — Dynamic Island with Spoken Briefing, Private App Tracker & Neural Voice | Showcase";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
